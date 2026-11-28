@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:52:18.066Z",
+ "updated": "2026-11-28T19:10:40.605Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -41,6 +41,30 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-11-28T19:10:40.304Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "RI: top-10 share unknown; liq $2094 < $10000",
+   "mint": "BU5W6hUHfpWBKB6JMoAMLFab3DZwPZ1kRKChBaDgpump",
+   "source": "SmugCalls https://t.me/SmugCalls/28590"
+  },
+  {
+   "t": "2026-11-28T19:10:31.693Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "OBAMA: top-10 share unknown",
+   "mint": "3v8fWxnfyeFQSNW5sxfRwbXfCw3773UuKSoNBpTfpump",
+   "source": "SmugCalls https://t.me/SmugCalls/28592"
+  },
+  {
+   "t": "2026-11-28T19:10:23.075Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Stock: top-10 share unknown; liq $4163 < $10000",
+   "mint": "3GpmcWWPtuRGZtGnPmKApBEZyKvZU5Pe1jrBzwdZmf9b",
+   "source": "SmugCalls https://t.me/SmugCalls/28593"
+  },
   {
    "t": "2026-11-28T11:52:17.766Z",
    "mode": "PAPER",
@@ -496,30 +520,6 @@
    "msg": "BUSTED: top-10 share unknown",
    "mint": "Gg3XUJHFoFSha6cWFDT2im8mtNuSHhCzp2D4naowpump",
    "source": "PumpPillSignals https://t.me/PumpPillSignals/52931"
-  },
-  {
-   "t": "2026-11-18T01:44:03.892Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "DЕWIЕ: top-10 share unknown; liquidity unknown",
-   "mint": "GzHCniEYu7SeFYvNCrmL2HgEePd2bVViKTx7pwtwpump",
-   "source": "SmugCalls https://t.me/SmugCalls/26271"
-  },
-  {
-   "t": "2026-11-18T01:43:55.231Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Crypto: top-10 share unknown; liquidity unknown",
-   "mint": "25KGXWSJUk7shhkq8zzXg7qxwUT6YbNvhxG9DFLzuTL3",
-   "source": "SmugCalls https://t.me/SmugCalls/26272"
-  },
-  {
-   "t": "2026-11-18T01:43:46.623Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "rockstar: top-10 share unknown",
-   "mint": "9HFUEab7sompLDPTAaTGkryMNGbtBaFMhHMVpJEBpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/52932"
   }
  ]
 }
