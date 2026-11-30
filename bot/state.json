@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-11-30T03:48:56.608Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Coin: top-10 share unknown",
+   "mint": "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
+   "source": "SmugCalls https://t.me/SmugCalls/28888"
+  },
+  {
+   "t": "2026-11-30T03:48:41.365Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "motion: top-10 share unknown; liquidity unknown",
+   "mint": "DtUtrrZSTS1zogAeHzEFeG9zPxk3MJZ4CG2RUYdapump",
+   "source": "SmugCalls https://t.me/SmugCalls/28889"
+  },
+  {
    "t": "2026-11-29T22:53:19.886Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,26 +1601,10 @@
    "msg": "Crypto: top-10 share unknown",
    "mint": "qhbbjGBKJxW3AZGqngWM5tHcrENR3pVoRB9MCf1pump",
    "source": "PumpPillSignals https://t.me/PumpPillSignals/51051"
-  },
-  {
-   "t": "2026-10-30T14:19:52.773Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "laptop: top-10 share unknown",
-   "mint": "GEWDAj3NaK3WVpgjhusnZq8CMsYu9yQPRRxApfXwpump",
-   "source": "SmugCalls https://t.me/SmugCalls/22936"
-  },
-  {
-   "t": "2026-10-30T14:19:44.574Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "NIG: top-10 share unknown",
-   "mint": "2xkczG594A3iYjpJdECVSZooukxu13GwRgGxVTJvpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/50991"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-11-29",
+ "day": "2026-11-30",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -1908,8 +1908,10 @@
   "3M26msBkokfckpvkbkRWP9m2ypo9jkx7hJz8mDc2pump": "2026-11-29T16:32:17+00:00",
   "xLsxYqUkQShKyAGwQDjsEbyAqdrGXvCXNu13jDXukue": "2026-11-29T16:26:30+00:00",
   "2xJ868Nmavg4fHc9rj76X7eWLNiTMD4bjmHrqCwspump": "2026-11-29T22:47:22+00:00",
-  "B4B2hAg6HKCq9a3DZddztm3TcjxzaMfGFZFdRFJ3FXnW": "2026-11-29T22:43:02+00:00"
+  "B4B2hAg6HKCq9a3DZddztm3TcjxzaMfGFZFdRFJ3FXnW": "2026-11-29T22:43:02+00:00",
+  "DtUtrrZSTS1zogAeHzEFeG9zPxk3MJZ4CG2RUYdapump": "2026-11-30T03:46:03+00:00",
+  "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump": "2026-11-30T03:40:33+00:00"
  },
  "spy": {},
- "lastRun": "2026-11-29T22:53:20.186Z"
+ "lastRun": "2026-11-30T03:48:56.908Z"
 }
