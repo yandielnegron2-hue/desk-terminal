@@ -1,205 +1,205 @@
 {
- "scrapedAt": "2026-12-01T04:58:57+00:00",
+ "scrapedAt": "2026-12-01T23:33:25+00:00",
  "calls": [
   {
    "channel": "SmugCalls",
-   "time": "2026-12-01T04:54:36+00:00",
-   "link": "https://t.me/SmugCalls/29048",
-   "symbol": "FC",
-   "ca": "D73azB8BivAKm9HfhCkib1doEzStcFjdGDu9VH7Bpump",
-   "callMc": 9000.0,
-   "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $FC D73azB8BivAKm9HfhCkib1doEzStcFjdGDu9VH7Bpump 💊 MC ~$9K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 99 grads / 3902 launches aped early. DYOR, fam. 🔥"
+   "time": "2026-12-01T23:30:42+00:00",
+   "link": "https://t.me/SmugCalls/29200",
+   "symbol": "IFO",
+   "ca": "EKqghYt48may2m3oeVP3xcqmFGE3KUiauB8ckex6xmjq",
+   "callMc": null,
+   "callLiq": null,
+   "text": "📉 RETRACE WATCH $IFO did 8.8x post-migration, now ~40% off peak high-risk zone — most don't recover EKqghYt48may2m3oeVP3xcqmFGE3KUiauB8ckex6xmjq ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-01T04:47:24+00:00",
-   "link": "https://t.me/SmugCalls/29047",
-   "symbol": "Pink",
-   "ca": "9Xk9sodSSs92oXdZJAu69RAnGhXfyETSiobqm2gjpump",
+   "time": "2026-12-01T23:30:30+00:00",
+   "link": "https://t.me/SmugCalls/29199",
+   "symbol": "Warren",
+   "ca": "Cz2bE734NYQcb867bEXWdaX7L2QRmWSo1MEeeZYfpump",
+   "callMc": 14000.0,
+   "callLiq": 7000.0,
+   "text": "😏 SMUG CALL $Warren Cz2bE734NYQcb867bEXWdaX7L2QRmWSo1MEeeZYfpump 💊 MC ~$14K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:30:22+00:00",
+   "link": "https://t.me/SmugCalls/29198",
+   "symbol": "BUFFETT",
+   "ca": "3KoXQ9utKEH1VF74H31VKL5cdmxBopqFStjKNvyFpump",
+   "callMc": 14000.0,
+   "callLiq": 7000.0,
+   "text": "😏 SMUG CALL $BUFFETT 3KoXQ9utKEH1VF74H31VKL5cdmxBopqFStjKNvyFpump 💊 MC ~$14K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 6 grads / 1059 launches aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:27:59+00:00",
+   "link": "https://t.me/SmugCalls/29197",
+   "symbol": "BUFFET",
+   "ca": "AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump",
+   "callMc": 18000.0,
+   "callLiq": 9000.0,
+   "text": "😏 SMUG CALL $BUFFET AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump 💊 MC ~$18K · Liq $9K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 5 grads / 243 launches aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:24:28+00:00",
+   "link": "https://t.me/SmugCalls/29196",
+   "symbol": "BUFFETTCOIN",
+   "ca": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+   "callMc": null,
+   "callLiq": null,
+   "text": "📉 RETRACE WATCH $BUFFETTCOIN did 11.9x post-migration, now ~40% off peak high-risk zone — most don't recover 4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:22:12+00:00",
+   "link": "https://t.me/SmugCalls/29195",
+   "symbol": "Warren",
+   "ca": "Cz2bE734NYQcb867bEXWdaX7L2QRmWSo1MEeeZYfpump",
+   "callMc": 14000.0,
+   "callLiq": 7000.0,
+   "text": "😏 SMUG CALL $Warren Cz2bE734NYQcb867bEXWdaX7L2QRmWSo1MEeeZYfpump 💊 MC ~$14K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:20:05+00:00",
+   "link": "https://t.me/SmugCalls/29194",
+   "symbol": "Warren",
+   "ca": "Cz2bE734NYQcb867bEXWdaX7L2QRmWSo1MEeeZYfpump",
+   "callMc": 14000.0,
+   "callLiq": 7000.0,
+   "text": "😏 SMUG CALL $Warren Cz2bE734NYQcb867bEXWdaX7L2QRmWSo1MEeeZYfpump 💊 MC ~$14K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:18:03+00:00",
+   "link": "https://t.me/SmugCalls/29193",
+   "symbol": "Warren",
+   "ca": "BVRciqoXejEbngofQLZsdyZT2ay3eJ9c9XejEAWQYiUz",
+   "callMc": 15000.0,
+   "callLiq": 7000.0,
+   "text": "😏 SMUG CALL $Warren BVRciqoXejEbngofQLZsdyZT2ay3eJ9c9XejEAWQYiUz 💊 MC ~$15K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 9 grads / 1072 launches aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:15:59+00:00",
+   "link": "https://t.me/SmugCalls/29192",
+   "symbol": "Warren",
+   "ca": "BVRciqoXejEbngofQLZsdyZT2ay3eJ9c9XejEAWQYiUz",
+   "callMc": 15000.0,
+   "callLiq": 7000.0,
+   "text": "😏 SMUG CALL $Warren BVRciqoXejEbngofQLZsdyZT2ay3eJ9c9XejEAWQYiUz 💊 MC ~$15K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 9 grads / 1072 launches aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:15:15+00:00",
+   "link": "https://t.me/SmugCalls/29191",
+   "symbol": "Kind",
+   "ca": "GEFQmk7xeRJCRQaZjo93BaUNSW9VZqYquLBfSYUxpump",
+   "callMc": 16000.0,
+   "callLiq": 8000.0,
+   "text": "😏 SMUG CALL $Kind GEFQmk7xeRJCRQaZjo93BaUNSW9VZqYquLBfSYUxpump 💊 MC ~$16K · Liq $8K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 22 grads / 822 launches aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:12:54+00:00",
+   "link": "https://t.me/SmugCalls/29190",
+   "symbol": "?",
+   "ca": "AkE1KEzuF7DBuEiDZtDG5xeU2q6EMcCdv9kYH7H4Y2Bs",
+   "callMc": 18000.0,
+   "callLiq": 6000.0,
+   "text": "😏 SMUG CALL $? AkE1KEzuF7DBuEiDZtDG5xeU2q6EMcCdv9kYH7H4Y2Bs 💊 MC ~$18K · Liq $6K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:06:03+00:00",
+   "link": "https://t.me/SmugCalls/29189",
+   "symbol": "BUFFETTCOIN",
+   "ca": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
+   "callMc": null,
+   "callLiq": null,
+   "text": "📉 RETRACE WATCH $BUFFETTCOIN did 11.9x post-migration, now ~40% off peak high-risk zone — most don't recover 4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:02:30+00:00",
+   "link": "https://t.me/SmugCalls/29188",
+   "symbol": "greedy",
+   "ca": "HNTkVzoSfwbXuBx62CmjHW1Mr71MHKaxVjvywZCiey4U",
+   "callMc": 14000.0,
+   "callLiq": 7000.0,
+   "text": "😏 SMUG CALL $greedy HNTkVzoSfwbXuBx62CmjHW1Mr71MHKaxVjvywZCiey4U 💊 MC ~$14K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 343 grads / 53511 launches aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T23:02:04+00:00",
+   "link": "https://t.me/SmugCalls/29187",
+   "symbol": "?",
+   "ca": "AkE1KEzuF7DBuEiDZtDG5xeU2q6EMcCdv9kYH7H4Y2Bs",
+   "callMc": 18000.0,
+   "callLiq": 6000.0,
+   "text": "😏 SMUG CALL $? AkE1KEzuF7DBuEiDZtDG5xeU2q6EMcCdv9kYH7H4Y2Bs 💊 MC ~$18K · Liq $6K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2026-12-01T22:57:05+00:00",
+   "link": "https://t.me/SmugCalls/29186",
+   "symbol": "COOKED",
+   "ca": "8Kda9witPv3VhTin2ZgChDddhCH5GFfF9zxZgtR63EV2",
    "callMc": 7000.0,
    "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $Pink 9Xk9sodSSs92oXdZJAu69RAnGhXfyETSiobqm2gjpump 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 5 grads / 1650 launches aped early. DYOR, fam. 🔥"
+   "text": "😏 SMUG CALL $COOKED 8Kda9witPv3VhTin2ZgChDddhCH5GFfF9zxZgtR63EV2 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 343 grads / 53511 launches aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-01T04:38:37+00:00",
-   "link": "https://t.me/SmugCalls/29046",
-   "symbol": "HOE",
-   "ca": "DfUc2vaTh3nD6ybA2nNhyjWaSckwsPgVG4oT5dRfpump",
-   "callMc": 17000.0,
-   "callLiq": 8000.0,
-   "text": "😏 SMUG CALL $HOE DfUc2vaTh3nD6ybA2nNhyjWaSckwsPgVG4oT5dRfpump 💊 MC ~$17K · Liq $8K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 3 grads / 6 launches ✅ aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T04:28:36+00:00",
-   "link": "https://t.me/SmugCalls/29045",
-   "symbol": "Shawty",
-   "ca": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
-   "callMc": 13000.0,
-   "callLiq": 7000.0,
-   "text": "😏 SMUG CALL $Shawty 9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump 💊 MC ~$13K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 6 grads / 917 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T04:28:35+00:00",
-   "link": "https://t.me/SmugCalls/29044",
-   "symbol": "Shawty",
-   "ca": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
-   "callMc": 13000.0,
-   "callLiq": 7000.0,
-   "text": "😏 SMUG CALL $Shawty 9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump 💊 MC ~$13K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 6 grads / 917 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T04:27:31+00:00",
-   "link": "https://t.me/SmugCalls/29043",
-   "symbol": "Shawty",
-   "ca": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
-   "callMc": 13000.0,
-   "callLiq": 7000.0,
-   "text": "😏 SMUG CALL $Shawty 9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump 💊 MC ~$13K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 6 grads / 917 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T04:18:06+00:00",
-   "link": "https://t.me/SmugCalls/29042",
-   "symbol": "Shawty",
-   "ca": "9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump",
-   "callMc": 13000.0,
-   "callLiq": 7000.0,
-   "text": "😏 SMUG CALL $Shawty 9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump 💊 MC ~$13K · Liq $7K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 6 grads / 917 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T04:16:27+00:00",
-   "link": "https://t.me/SmugCalls/29041",
-   "symbol": "LMSM",
-   "ca": "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
-   "callMc": null,
-   "callLiq": null,
-   "text": "📉 RETRACE WATCH $LMSM did 2.5x post-migration, now ~40% off peak high-risk zone — most don't recover 8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T04:11:42+00:00",
-   "link": "https://t.me/SmugCalls/29040",
-   "symbol": "啓発",
-   "ca": "DDmgsmgsKqZwUAUY7nrkDtNTkc4nFwroNWgGKpqUpump",
-   "callMc": 12000.0,
-   "callLiq": 6000.0,
-   "text": "😏 SMUG CALL $啓発 DDmgsmgsKqZwUAUY7nrkDtNTkc4nFwroNWgGKpqUpump 💊 MC ~$12K · Liq $6K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 6 grads / 881 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T04:04:26+00:00",
-   "link": "https://t.me/SmugCalls/29039",
-   "symbol": "CI",
-   "ca": "5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump",
-   "callMc": 7000.0,
-   "callLiq": 3000.0,
-   "text": "😏 SMUG CALL $CI 5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump 💊 MC ~$7K · Liq $3K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 20922 grads / 226724 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T03:57:22+00:00",
-   "link": "https://t.me/SmugCalls/29038",
-   "symbol": "CI",
-   "ca": "5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump",
-   "callMc": 7000.0,
-   "callLiq": 3000.0,
-   "text": "😏 SMUG CALL $CI 5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump 💊 MC ~$7K · Liq $3K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 20922 grads / 226724 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T03:54:11+00:00",
-   "link": "https://t.me/SmugCalls/29037",
-   "symbol": "CI",
-   "ca": "5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump",
-   "callMc": 7000.0,
-   "callLiq": 3000.0,
-   "text": "😏 SMUG CALL $CI 5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump 💊 MC ~$7K · Liq $3K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 20922 grads / 226724 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T03:49:53+00:00",
-   "link": "https://t.me/SmugCalls/29036",
-   "symbol": "RUG",
-   "ca": "FvUt8mzXUUQHES4yYnwidvVtUzZwUH3BLR2jcEteRUG",
-   "callMc": null,
-   "callLiq": null,
-   "text": "🛬 MIGRATION WATCH $RUG graduated & holding +75% above migration price (5m in) FvUt8mzXUUQHES4yYnwidvVtUzZwUH3BLR2jcEteRUG ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T03:45:43+00:00",
-   "link": "https://t.me/SmugCalls/29035",
-   "symbol": "SNIBBU",
-   "ca": "CWSh2A7Z5UtZcbtkL2RFpXzBEp3cimxaPX2qCvRopump",
-   "callMc": 9000.0,
-   "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $SNIBBU CWSh2A7Z5UtZcbtkL2RFpXzBEp3cimxaPX2qCvRopump 💊 MC ~$9K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 3 grads / 344 launches aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T03:43:17+00:00",
-   "link": "https://t.me/SmugCalls/29034",
-   "symbol": "Kekius",
-   "ca": "3TtKFAfcjyHxaJcWSCoM65u4KnoSmwTHociFNCdppump",
+   "time": "2026-12-01T22:45:47+00:00",
+   "link": "https://t.me/SmugCalls/29185",
+   "symbol": "Erosion",
+   "ca": "5Bg1tYuLtWkrkC6GJsx3YeRR9AfMnzh3CwfeenaGm4zZ",
    "callMc": 8000.0,
    "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $Kekius 3TtKFAfcjyHxaJcWSCoM65u4KnoSmwTHociFNCdppump 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 6 grads / 917 launches aped early. DYOR, fam. 🔥"
+   "text": "😏 SMUG CALL $Erosion 5Bg1tYuLtWkrkC6GJsx3YeRR9AfMnzh3CwfeenaGm4zZ 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 4 grads / 1165 launches aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-01T03:42:13+00:00",
-   "link": "https://t.me/SmugCalls/29033",
-   "symbol": "SNIBBU",
-   "ca": "CWSh2A7Z5UtZcbtkL2RFpXzBEp3cimxaPX2qCvRopump",
-   "callMc": 9000.0,
-   "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $SNIBBU CWSh2A7Z5UtZcbtkL2RFpXzBEp3cimxaPX2qCvRopump 💊 MC ~$9K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 3 grads / 344 launches aped early. DYOR, fam. 🔥"
+   "time": "2026-12-01T22:44:43+00:00",
+   "link": "https://t.me/SmugCalls/29184",
+   "symbol": null,
+   "ca": "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh",
+   "callMc": 22000.0,
+   "callLiq": 10000.0,
+   "text": "😏 SMUG CALL $2027 7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh 💊 MC ~$22K · Liq $10K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-01T03:25:31+00:00",
-   "link": "https://t.me/SmugCalls/29032",
-   "symbol": "jack",
-   "ca": "G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump",
-   "callMc": null,
-   "callLiq": null,
-   "text": "📉 RETRACE WATCH $jack did 3.9x post-migration, now ~40% off peak high-risk zone — most don't recover G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-01T03:10:34+00:00",
-   "link": "https://t.me/SmugCalls/29031",
-   "symbol": "LarpGPT",
-   "ca": "c2ZCDbFidCd8nmmwxWJsiXeYkn6KC5A7rYB7kTapump",
-   "callMc": 7000.0,
+   "time": "2026-12-01T22:43:00+00:00",
+   "link": "https://t.me/SmugCalls/29183",
+   "symbol": "Erosion",
+   "ca": "5Bg1tYuLtWkrkC6GJsx3YeRR9AfMnzh3CwfeenaGm4zZ",
+   "callMc": 8000.0,
    "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $LarpGPT c2ZCDbFidCd8nmmwxWJsiXeYkn6KC5A7rYB7kTapump 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 5 grads / 308 launches aped early. DYOR, fam. 🔥"
+   "text": "😏 SMUG CALL $Erosion 5Bg1tYuLtWkrkC6GJsx3YeRR9AfMnzh3CwfeenaGm4zZ 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN 🧬 creator: 4 grads / 1165 launches aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-01T03:09:41+00:00",
-   "link": "https://t.me/SmugCalls/29030",
-   "symbol": "jack",
-   "ca": "G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump",
-   "callMc": null,
+   "time": "2026-12-01T22:38:46+00:00",
+   "link": "https://t.me/SmugCalls/29182",
+   "symbol": "fomo",
+   "ca": "EJS9MtPTos4Jqf3kuRBWByFysDfTEQNsTGqc7jDM2H3y",
+   "callMc": 20900.0,
    "callLiq": null,
-   "text": "🛬 MIGRATION WATCH $jack graduated & holding +132% above migration price (5m in) G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+   "text": "🚀 LAUNCH $fomo EJS9MtPTos4Jqf3kuRBWByFysDfTEQNsTGqc7jDM2H3y proven deployer · fresh pad 💊 MC ~$20.9K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-01T02:48:19+00:00",
-   "link": "https://t.me/SmugCalls/29029",
-   "symbol": "LMSM",
-   "ca": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
-   "callMc": null,
-   "callLiq": null,
-   "text": "📉 RETRACE WATCH $LMSM did 7.8x post-migration, now ~40% off peak high-risk zone — most don't recover 8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+   "time": "2026-12-01T22:37:03+00:00",
+   "link": "https://t.me/SmugCalls/29181",
+   "symbol": null,
+   "ca": "7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh",
+   "callMc": 22000.0,
+   "callLiq": 10000.0,
+   "text": "😏 SMUG CALL $2027 7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh 💊 MC ~$22K · Liq $10K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "bitconggems",
