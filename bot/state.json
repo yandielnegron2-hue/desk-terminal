@@ -3,6 +3,38 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-02T18:27:55.658Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "HIKU: top-10 share unknown; liquidity unknown",
+   "mint": "BRxrvgh47A9uLc1o5kQ3GcP3bSAUnmMyXH4YuimE2UqV",
+   "source": "SmugCalls https://t.me/SmugCalls/29340"
+  },
+  {
+   "t": "2026-12-02T18:27:47.031Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "GROKAMI: top-10 share unknown; liquidity unknown",
+   "mint": "6V9XfAozS4gPtiNHJiJ8yv7kBDq8hV9ivzNFtzCspump",
+   "source": "SmugCalls https://t.me/SmugCalls/29341"
+  },
+  {
+   "t": "2026-12-02T18:27:38.474Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "GROKAMI: top-10 share unknown; liquidity unknown",
+   "mint": "GWswqv1WtoSqrBRdJD16rxbrvtYcjTB3Y7XMwXg7pump",
+   "source": "SmugCalls https://t.me/SmugCalls/29342"
+  },
+  {
+   "t": "2026-12-02T18:27:29.882Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "2027: top-10 share unknown; liq $9970 < $10000",
+   "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
+   "source": "SmugCalls https://t.me/SmugCalls/29344"
+  },
+  {
    "t": "2026-12-01T23:34:09.015Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1569,42 +1601,10 @@
    "msg": "jeff: LP status unknown; top-10 share unknown",
    "mint": "HAsTKXYvv65zM7J6Cu5o5PcZsiKMQYo5oz4WPjgqwP6k",
    "source": "PumpPillSignals https://t.me/PumpPillSignals/51289"
-  },
-  {
-   "t": "2026-11-01T00:32:48.872Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "NICO: top-10 share unknown; liq $8024 < $10000",
-   "mint": "HXor5zAuNumegyKKnsZnxHkaVN1CJQvvHcyJsXDapump",
-   "source": "SmugCalls https://t.me/SmugCalls/23079"
-  },
-  {
-   "t": "2026-10-31T21:54:09.063Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "VAMPCAT: top-10 share unknown",
-   "mint": "4rsSV6L6mQ6jN587eKi5tNgkbgdzc8c9fxEVY8wapump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/51225"
-  },
-  {
-   "t": "2026-10-31T21:54:00.638Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ANAKIN: LP status unknown; top-10 share unknown",
-   "mint": "ExxzYBTt3jwU5MUxuw2F4toYbTLdFwThSjyaCn6Xpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/51226"
-  },
-  {
-   "t": "2026-10-31T14:42:03.150Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "PUMPE: top-10 share unknown",
-   "mint": "7Nr1NvVdsczHyLsVT1z3uAJ1tLBL7n6PkP8fYkFbpump",
-   "source": "SmugCalls https://t.me/SmugCalls/23033"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-01",
+ "day": "2026-12-02",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -1918,8 +1918,12 @@
   "Cz2bE734NYQcb867bEXWdaX7L2QRmWSo1MEeeZYfpump": "2026-12-01T23:30:30+00:00",
   "3KoXQ9utKEH1VF74H31VKL5cdmxBopqFStjKNvyFpump": "2026-12-01T23:30:22+00:00",
   "AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump": "2026-12-01T23:27:59+00:00",
-  "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "2026-12-01T23:24:28+00:00"
+  "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump": "2026-12-01T23:24:28+00:00",
+  "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": "2026-12-02T18:21:09+00:00",
+  "GWswqv1WtoSqrBRdJD16rxbrvtYcjTB3Y7XMwXg7pump": "2026-12-02T18:15:46+00:00",
+  "6V9XfAozS4gPtiNHJiJ8yv7kBDq8hV9ivzNFtzCspump": "2026-12-02T18:15:04+00:00",
+  "BRxrvgh47A9uLc1o5kQ3GcP3bSAUnmMyXH4YuimE2UqV": "2026-12-02T18:12:31+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-01T23:34:09.315Z"
+ "lastRun": "2026-12-02T18:27:55.959Z"
 }
