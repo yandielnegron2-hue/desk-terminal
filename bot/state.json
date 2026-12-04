@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-04T18:53:18.005Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "ニガチュ: top-10 share unknown; liq $3225 < $10000",
+   "mint": "8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg",
+   "source": "SmugCalls https://t.me/SmugCalls/29660"
+  },
+  {
+   "t": "2026-12-04T18:53:09.829Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "HANUKKOIN: top-10 share unknown",
+   "mint": "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump",
+   "source": "SmugCalls https://t.me/SmugCalls/29661"
+  },
+  {
    "t": "2026-12-04T10:00:41.998Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,22 +1601,6 @@
    "msg": "ANAKINCORE: top-10 share unknown",
    "mint": "EZZ4WS7XXKgWP2btL2iTjHz4of9PT16tCDMd1LTCpump",
    "source": "SmugCalls https://t.me/SmugCalls/23258"
-  },
-  {
-   "t": "2026-11-01T22:23:37.455Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Mincho: top-10 share unknown; liquidity unknown",
-   "mint": "5PnZ5fABMzyYh8M2t8BAwrbbrGo9TUh2oh1NZjnspump",
-   "source": "SmugCalls https://t.me/SmugCalls/23259"
-  },
-  {
-   "t": "2026-11-01T22:23:28.712Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Peanut: top-10 share unknown; liquidity unknown",
-   "mint": "GABQewqvS95cMcBi7aKk8kWTDT3QWZzDoTsq9WCbpump",
-   "source": "SmugCalls https://t.me/SmugCalls/23260"
   }
  ],
  "consecutiveLosses": 0,
@@ -1924,8 +1924,10 @@
   "6V9XfAozS4gPtiNHJiJ8yv7kBDq8hV9ivzNFtzCspump": "2026-12-02T18:15:04+00:00",
   "BRxrvgh47A9uLc1o5kQ3GcP3bSAUnmMyXH4YuimE2UqV": "2026-12-02T18:12:31+00:00",
   "8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump": "2026-12-04T09:58:30+00:00",
-  "ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump": "2026-12-04T09:57:18+00:00"
+  "ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump": "2026-12-04T09:57:18+00:00",
+  "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump": "2026-12-04T18:52:38+00:00",
+  "8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg": "2026-12-04T18:38:18+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-04T10:00:42.298Z"
+ "lastRun": "2026-12-04T18:53:18.306Z"
 }

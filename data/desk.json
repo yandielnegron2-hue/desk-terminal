@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:00:42.298Z",
+ "updated": "2026-12-04T18:53:18.306Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 2,
+ "feedLagSec": 1,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,22 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-04T18:53:18.005Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "ニガチュ: top-10 share unknown; liq $3225 < $10000",
+   "mint": "8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg",
+   "source": "SmugCalls https://t.me/SmugCalls/29660"
+  },
+  {
+   "t": "2026-12-04T18:53:09.829Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "HANUKKOIN: top-10 share unknown",
+   "mint": "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump",
+   "source": "SmugCalls https://t.me/SmugCalls/29661"
+  },
   {
    "t": "2026-12-04T10:00:41.998Z",
    "mode": "PAPER",
@@ -504,22 +520,6 @@
    "msg": "COAL: top-10 share unknown; liquidity unknown",
    "mint": "5sZCi2s5MA9X8MBxT9AgmZTEm1QMUY2xZvh3cyrfpump",
    "source": "SmugCalls https://t.me/SmugCalls/27009"
-  },
-  {
-   "t": "2026-11-22T01:39:37.115Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Santa: LP status unknown; top-10 share unknown; liq $3 < $10000",
-   "mint": "GibjqQwWJFtufQiTG7dAPNnazU8rZMPmeYCjco9Wpump",
-   "source": "SmugCalls https://t.me/SmugCalls/27010"
-  },
-  {
-   "t": "2026-11-21T21:46:30.856Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "BEAR: LP status unknown; top-10 share unknown; liq $1 < $10000",
-   "mint": "9aDNu3JSWBq6YNDEwPLNguRFw8q9ey3E5VuLsfYFpump",
-   "source": "SmugCalls https://t.me/SmugCalls/26953"
   }
  ]
 }
