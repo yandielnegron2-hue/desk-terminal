@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-05T01:26:55.554Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "P-ocalypse: top-10 share unknown; liquidity unknown",
+   "mint": "H4UFNWKJghbjWZZLcsYS1zw9ahBx1oG2SoMPy2xJpump",
+   "source": "SmugCalls https://t.me/SmugCalls/29718"
+  },
+  {
+   "t": "2026-12-05T01:26:47.114Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "P: top-10 share unknown; liquidity unknown",
+   "mint": "BECpiFpYFLmr33NvP1pNDRgebukGkWPjpkia5FY5V95e",
+   "source": "SmugCalls https://t.me/SmugCalls/29719"
+  },
+  {
    "t": "2026-12-04T18:53:18.005Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,26 +1601,10 @@
    "msg": "WWIII: top-10 share unknown",
    "mint": "GD52VfoPZdad4hiNPg4UnjtDGsS4WiM3mqS8j1czpump",
    "source": "SmugCalls https://t.me/SmugCalls/23331"
-  },
-  {
-   "t": "2026-11-02T01:37:11.873Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "meme: top-10 share unknown; liquidity unknown",
-   "mint": "bA27YvxnoNDD52PHXPHqyK9sRfK1NgvNLuK8abJpump",
-   "source": "SmugCalls https://t.me/SmugCalls/23292"
-  },
-  {
-   "t": "2026-11-01T22:23:45.949Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ANAKINCORE: top-10 share unknown",
-   "mint": "EZZ4WS7XXKgWP2btL2iTjHz4of9PT16tCDMd1LTCpump",
-   "source": "SmugCalls https://t.me/SmugCalls/23258"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-04",
+ "day": "2026-12-05",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -1926,8 +1926,10 @@
   "8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump": "2026-12-04T09:58:30+00:00",
   "ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump": "2026-12-04T09:57:18+00:00",
   "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump": "2026-12-04T18:52:38+00:00",
-  "8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg": "2026-12-04T18:38:18+00:00"
+  "8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg": "2026-12-04T18:38:18+00:00",
+  "BECpiFpYFLmr33NvP1pNDRgebukGkWPjpkia5FY5V95e": "2026-12-05T01:22:59+00:00",
+  "H4UFNWKJghbjWZZLcsYS1zw9ahBx1oG2SoMPy2xJpump": "2026-12-05T01:15:18+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-04T18:53:18.306Z"
+ "lastRun": "2026-12-05T01:26:55.855Z"
 }
