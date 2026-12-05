@@ -3,6 +3,14 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-05T18:20:54.793Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Kweebo: top-10 share unknown; liquidity unknown",
+   "mint": "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj",
+   "source": "SmugCalls https://t.me/SmugCalls/29834"
+  },
+  {
    "t": "2026-12-05T01:26:55.554Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1593,14 +1601,6 @@
    "msg": "DWOG: top-10 share unknown; liquidity unknown",
    "mint": "885Xz3LsVnSJvpDhQ9YYq3SPFEyjfy4V7KYc5exFpump",
    "source": "SmugCalls https://t.me/SmugCalls/23447"
-  },
-  {
-   "t": "2026-11-02T08:14:57.599Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "WWIII: top-10 share unknown",
-   "mint": "GD52VfoPZdad4hiNPg4UnjtDGsS4WiM3mqS8j1czpump",
-   "source": "SmugCalls https://t.me/SmugCalls/23331"
   }
  ],
  "consecutiveLosses": 0,
@@ -1928,8 +1928,9 @@
   "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump": "2026-12-04T18:52:38+00:00",
   "8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg": "2026-12-04T18:38:18+00:00",
   "BECpiFpYFLmr33NvP1pNDRgebukGkWPjpkia5FY5V95e": "2026-12-05T01:22:59+00:00",
-  "H4UFNWKJghbjWZZLcsYS1zw9ahBx1oG2SoMPy2xJpump": "2026-12-05T01:15:18+00:00"
+  "H4UFNWKJghbjWZZLcsYS1zw9ahBx1oG2SoMPy2xJpump": "2026-12-05T01:15:18+00:00",
+  "AMnaeGwhK6pCVcQSiNMwEoyXf9knM1RuTHP7BjXMuEHj": "2026-12-05T18:12:36+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-05T09:29:55.050Z"
+ "lastRun": "2026-12-05T18:20:55.093Z"
 }
