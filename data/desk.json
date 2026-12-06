@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:17:58.410Z",
+ "updated": "2026-12-06T07:47:39.657Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -41,6 +41,14 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-06T07:47:39.355Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Tesla: top-10 share unknown",
+   "mint": "4WnGk1BfSqcGoHawirpyKNSQMsREVsWPNbawwW5apump",
+   "source": "SmugCalls https://t.me/SmugCalls/29937"
+  },
   {
    "t": "2026-12-05T18:20:54.793Z",
    "mode": "PAPER",
@@ -512,14 +520,6 @@
    "msg": "ER-100: top-10 share unknown; liq $5794 < $10000",
    "mint": "6FUsdyjaGrBoG8UNbpWwTp9qu6ehL3SCeHRc1fnepump",
    "source": "SmugCalls https://t.me/SmugCalls/27176"
-  },
-  {
-   "t": "2026-11-22T22:02:15.874Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "SLOPMAS: top-10 share unknown; liquidity unknown",
-   "mint": "GinQ9J6pUiTt5C5a73YkSJ4N46oF45CWJ65wMidYpump",
-   "source": "SmugCalls https://t.me/SmugCalls/27177"
   }
  ]
 }
