@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:55:16.155Z",
+ "updated": "2026-12-11T09:32:14.236Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 2,
+ "feedLagSec": 1,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,14 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-11T09:32:13.935Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "TWO: top-10 share unknown",
+   "mint": "EzzwUF4JZjXiEoFBYF6U86S7SDwfWx6bVe9yakLtpump",
+   "source": "SmugCalls https://t.me/SmugCalls/31021"
+  },
   {
    "t": "2026-12-10T18:55:15.854Z",
    "mode": "PAPER",
@@ -512,14 +520,6 @@
    "msg": "SOLCAP: top-10 share unknown",
    "mint": "J2We8huLbXG4Ueij766B6Yzjg3Ktf2qH5zhaD3cDpump",
    "source": "SmugCalls https://t.me/SmugCalls/28246"
-  },
-  {
-   "t": "2026-11-26T20:29:45.866Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "THANKS: top-10 share unknown; liq $1469 < $10000",
-   "mint": "BZJoKnd1fSrGrueoQsHwBy4UdRpd2WkJdboJJzXVpump",
-   "source": "SmugCalls https://t.me/SmugCalls/28161"
   }
  ]
 }
