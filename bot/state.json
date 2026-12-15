@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-15T07:40:51.477Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "santa: top-10 share unknown; liq $6989 < $10000",
+   "mint": "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump",
+   "source": "SmugCalls https://t.me/SmugCalls/31974"
+  },
+  {
+   "t": "2026-12-15T07:40:43.461Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Bodie: top-10 share unknown; liquidity unknown",
+   "mint": "Btu4qpdnoVdbgXaN1m6hj31HkaXMZQwwKznnDMETpump",
+   "source": "SmugCalls https://t.me/SmugCalls/31975"
+  },
+  {
    "t": "2026-12-14T10:13:37.597Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,26 +1601,10 @@
    "msg": "Xiaoman: top-10 share unknown; liquidity unknown",
    "mint": "HoLvxG8WTXCCZPHFhY77vPB38kqHKXgLJsBk2vGipump",
    "source": "SmugCalls https://t.me/SmugCalls/24177"
-  },
-  {
-   "t": "2026-11-06T16:57:49.088Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Habibi: top-10 share unknown; liquidity unknown",
-   "mint": "BC7q32LH2pCawt8EvRoATC8J7kM4aSW3PNQpC21Gpump",
-   "source": "SmugCalls https://t.me/SmugCalls/24178"
-  },
-  {
-   "t": "2026-11-06T16:57:40.516Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "bracket: top-10 share unknown; liq $9168 < $10000",
-   "mint": "EFWotn2UtV2c5QXMMHbSzmyrkU7wnfj7VpkNQGr1wk1z",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/51975"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -1963,8 +1963,10 @@
   "CPJEYrftm23UxrwLPqS1dtyBQU8CyppmzwcJxX6npump": "2026-12-13T22:35:51+00:00",
   "4UaMimRxbL3fRemehteyBNYDyCbHsA5aUR8U4UxWFhYx": "2026-12-13T22:32:38+00:00",
   "EoyU9NA2VHXwnD3f6DWipSaGWQipsjrDvZnQXJS6pump": "2026-12-14T10:04:30+00:00",
-  "2vBSf7rX8dRW5Rh5BDVfbexHfDVqkMrf5XvxBNcbpump": "2026-12-14T10:04:26+00:00"
+  "2vBSf7rX8dRW5Rh5BDVfbexHfDVqkMrf5XvxBNcbpump": "2026-12-14T10:04:26+00:00",
+  "Btu4qpdnoVdbgXaN1m6hj31HkaXMZQwwKznnDMETpump": "2026-12-15T07:40:05+00:00",
+  "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump": "2026-12-15T07:37:56+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-14T10:13:37.897Z"
+ "lastRun": "2026-12-15T07:40:51.778Z"
 }
