@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-16T14:21:06.564Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "ORDYNALS: top-10 share unknown",
+   "mint": "AzZssikfww6qcKpeiFgearDvbQ2uYqw6HkYGrvVPpump",
+   "source": "SmugCalls https://t.me/SmugCalls/32285"
+  },
+  {
+   "t": "2026-12-16T14:20:58.558Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "KimMani: top-10 share unknown; liquidity unknown",
+   "mint": "BrwMuK9iPRMfjMxhZh77fDMQpTrgGnQCbTSC4Uiwpump",
+   "source": "SmugCalls https://t.me/SmugCalls/32286"
+  },
+  {
    "t": "2026-12-16T03:12:10.824Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,22 +1601,6 @@
    "msg": "ODDS: top-10 share unknown; liquidity unknown",
    "mint": "BKvjmtidJCeDNtryFyVgJaVu8oLdKZMix9xW61Sepump",
    "source": "SmugCalls https://t.me/SmugCalls/24248"
-  },
-  {
-   "t": "2026-11-06T21:56:46.913Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "UEHI: top-10 share unknown",
-   "mint": "F8XXtaCPBwew71a8jy2qRUzxShTacbEskzG7KkU5ejMW",
-   "source": "SmugCalls https://t.me/SmugCalls/24224"
-  },
-  {
-   "t": "2026-11-06T21:56:38.734Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "GOODTIME: top-10 share unknown",
-   "mint": "Eyo1o3QYKQwdvP6UtK9dQLTZj2BBtoJdN4tMWB2Dpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/52015"
   }
  ],
  "consecutiveLosses": 0,
@@ -1967,8 +1967,10 @@
   "Btu4qpdnoVdbgXaN1m6hj31HkaXMZQwwKznnDMETpump": "2026-12-15T07:40:05+00:00",
   "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump": "2026-12-15T07:37:56+00:00",
   "7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj": "2026-12-16T03:09:20+00:00",
-  "Dw17eTFvudns68vmRELg2qtWp6DQ3dNUGmFjo6bmn73A": "2026-12-16T02:56:56+00:00"
+  "Dw17eTFvudns68vmRELg2qtWp6DQ3dNUGmFjo6bmn73A": "2026-12-16T02:56:56+00:00",
+  "BrwMuK9iPRMfjMxhZh77fDMQpTrgGnQCbTSC4Uiwpump": "2026-12-16T14:13:23+00:00",
+  "AzZssikfww6qcKpeiFgearDvbQ2uYqw6HkYGrvVPpump": "2026-12-16T14:12:53+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-16T03:12:11.125Z"
+ "lastRun": "2026-12-16T14:21:06.864Z"
 }
