@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:50:45.363Z",
+ "updated": "2026-12-17T23:09:54.302Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 1,
+ "feedLagSec": 2,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,22 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-17T23:09:54.001Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "HUMAN: top-10 share unknown; liquidity unknown",
+   "mint": "8RLnKn8g6omEvjFNPK7y3CXrhCzNQ17GpCgHnPkvpump",
+   "source": "SmugCalls https://t.me/SmugCalls/32636"
+  },
+  {
+   "t": "2026-12-17T23:09:45.682Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "ARTEX: top-10 share unknown; liquidity unknown",
+   "mint": "CZJTYaAA8zitAsbALegrgjxxwQPWsDJLnEttU3C9pump",
+   "source": "SmugCalls https://t.me/SmugCalls/32637"
+  },
   {
    "t": "2026-12-17T19:50:45.062Z",
    "mode": "PAPER",
@@ -504,22 +520,6 @@
    "msg": "2027: top-10 share unknown; liq $9970 < $10000",
    "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
    "source": "SmugCalls https://t.me/SmugCalls/29344"
-  },
-  {
-   "t": "2026-12-01T23:34:09.015Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "BUFFETTCOIN: top-10 share unknown",
-   "mint": "4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump",
-   "source": "SmugCalls https://t.me/SmugCalls/29196"
-  },
-  {
-   "t": "2026-12-01T23:34:00.540Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "BUFFET: top-10 share unknown; liq $7964 < $10000",
-   "mint": "AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump",
-   "source": "SmugCalls https://t.me/SmugCalls/29197"
   }
  ]
 }
