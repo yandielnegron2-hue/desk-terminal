@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-17T02:29:11.557Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "FLEX: top-10 share unknown; liquidity unknown",
+   "mint": "Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump",
+   "source": "SmugCalls https://t.me/SmugCalls/32412"
+  },
+  {
+   "t": "2026-12-17T02:29:03.384Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "BERRY: top-10 share unknown; liquidity unknown",
+   "mint": "Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump",
+   "source": "SmugCalls https://t.me/SmugCalls/32413"
+  },
+  {
    "t": "2026-12-16T22:15:19.328Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,26 +1601,10 @@
    "msg": "SAHILL: top-10 share unknown; liquidity unknown",
    "mint": "J7sWdEt3guHTc5duLvdmhvnjuEkhcqa9M2fuaYzGpump",
    "source": "SmugCalls https://t.me/SmugCalls/24268"
-  },
-  {
-   "t": "2026-11-07T07:44:00.267Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "george: top-10 share unknown",
-   "mint": "Hbpjmu51QXzwojmtvnzzFtwpgYdP8SUwxTTDACGxpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/52065"
-  },
-  {
-   "t": "2026-11-07T01:34:55.597Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "熊猫: top-10 share unknown",
-   "mint": "13i7SfDDzg3t4MQnfZNtFKptHpv8HR2eaGRMfetSpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/52034"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-16",
+ "day": "2026-12-17",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -1970,8 +1970,10 @@
   "Dw17eTFvudns68vmRELg2qtWp6DQ3dNUGmFjo6bmn73A": "2026-12-16T02:56:56+00:00",
   "BrwMuK9iPRMfjMxhZh77fDMQpTrgGnQCbTSC4Uiwpump": "2026-12-16T14:13:23+00:00",
   "AzZssikfww6qcKpeiFgearDvbQ2uYqw6HkYGrvVPpump": "2026-12-16T14:12:53+00:00",
-  "6jT3WCq61d8SGxGQKyGsqujQUgFGLLvPRzUEpJ4apump": "2026-12-16T22:08:48+00:00"
+  "6jT3WCq61d8SGxGQKyGsqujQUgFGLLvPRzUEpJ4apump": "2026-12-16T22:08:48+00:00",
+  "Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump": "2026-12-17T02:25:31+00:00",
+  "Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump": "2026-12-17T02:16:59+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-16T22:15:19.629Z"
+ "lastRun": "2026-12-17T02:29:11.858Z"
 }
