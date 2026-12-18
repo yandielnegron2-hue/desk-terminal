@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-18T02:14:25.822Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "a/aut: top-10 share unknown; liq $2395 < $10000",
+   "mint": "3UwDuh1E244i2eAGqJ8w6pNf4SosYSCmuHD87KFeXVoa",
+   "source": "SmugCalls https://t.me/SmugCalls/32676"
+  },
+  {
+   "t": "2026-12-18T02:14:17.561Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Permanent: top-10 share unknown; liq $6674 < $10000",
+   "mint": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+   "source": "SmugCalls https://t.me/SmugCalls/32677"
+  },
+  {
    "t": "2026-12-17T23:09:54.001Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,26 +1601,10 @@
    "msg": "ASI: LP status unknown; top-10 share unknown; liq $2 < $10000",
    "mint": "E2nKLEbnSSd85ssJg4JYmHwD1VAtWncZwdF8hU9Rpump",
    "source": "SmugCalls https://t.me/SmugCalls/24476"
-  },
-  {
-   "t": "2026-11-08T19:11:33.067Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "FOMO: top-10 share unknown; liquidity unknown",
-   "mint": "FqUCVJTkjrLXFnYy7UFV3uAvAuJqi3Fhwna14iAQpump",
-   "source": "SmugCalls https://t.me/SmugCalls/24477"
-  },
-  {
-   "t": "2026-11-08T19:11:24.523Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "NIGOOR: top-10 share unknown; liquidity unknown",
-   "mint": "2NNMnL71YRqvnkA1TPmJLawtnJW857Nvk6qauybxpump",
-   "source": "SmugCalls https://t.me/SmugCalls/24478"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-17",
+ "day": "2026-12-18",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -1978,8 +1978,10 @@
   "G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump": "2026-12-17T15:14:34+00:00",
   "QKkGfof9y6xc9SisPa4GVknZ5YHnVCrGYHDGCuypump": "2026-12-17T19:45:50+00:00",
   "CZJTYaAA8zitAsbALegrgjxxwQPWsDJLnEttU3C9pump": "2026-12-17T23:05:23+00:00",
-  "8RLnKn8g6omEvjFNPK7y3CXrhCzNQ17GpCgHnPkvpump": "2026-12-17T22:55:24+00:00"
+  "8RLnKn8g6omEvjFNPK7y3CXrhCzNQ17GpCgHnPkvpump": "2026-12-17T22:55:24+00:00",
+  "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump": "2026-12-18T02:10:46+00:00",
+  "3UwDuh1E244i2eAGqJ8w6pNf4SosYSCmuHD87KFeXVoa": "2026-12-18T02:07:39+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-17T23:09:54.302Z"
+ "lastRun": "2026-12-18T02:14:26.123Z"
 }
