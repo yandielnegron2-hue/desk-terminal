@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:43:02.768Z",
+ "updated": "2026-12-18T23:06:20.267Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -41,6 +41,30 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-18T23:06:19.966Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "MIM: top-10 share unknown; liquidity unknown",
+   "mint": "FUica9TzMKnkhabgiR7foaiKbMR3Gjertp8CAcbfpump",
+   "source": "SmugCalls https://t.me/SmugCalls/32834"
+  },
+  {
+   "t": "2026-12-18T23:06:11.542Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "PODE: top-10 share unknown; liquidity unknown",
+   "mint": "3R6rqgEVwUZpUSAvpPPqq2ph7BgcdC7tzkGgFK29pump",
+   "source": "SmugCalls https://t.me/SmugCalls/32835"
+  },
+  {
+   "t": "2026-12-18T23:06:03.120Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "BAWK: top-10 share unknown",
+   "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
+   "source": "SmugCalls https://t.me/SmugCalls/32836"
+  },
   {
    "t": "2026-12-18T19:43:02.467Z",
    "mode": "PAPER",
@@ -496,30 +520,6 @@
    "msg": "P-ocalypse: top-10 share unknown; liquidity unknown",
    "mint": "H4UFNWKJghbjWZZLcsYS1zw9ahBx1oG2SoMPy2xJpump",
    "source": "SmugCalls https://t.me/SmugCalls/29718"
-  },
-  {
-   "t": "2026-12-05T01:26:47.114Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "P: top-10 share unknown; liquidity unknown",
-   "mint": "BECpiFpYFLmr33NvP1pNDRgebukGkWPjpkia5FY5V95e",
-   "source": "SmugCalls https://t.me/SmugCalls/29719"
-  },
-  {
-   "t": "2026-12-04T18:53:18.005Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ニガチュ: top-10 share unknown; liq $3225 < $10000",
-   "mint": "8SYfr6ZC7P3s77J66gVfnyAbbgoBVZXJe73Ce18KNrkg",
-   "source": "SmugCalls https://t.me/SmugCalls/29660"
-  },
-  {
-   "t": "2026-12-04T18:53:09.829Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "HANUKKOIN: top-10 share unknown",
-   "mint": "3cfVLhits2HCaY9v2Pebpekf52N9AZyBPEeSmVcCpump",
-   "source": "SmugCalls https://t.me/SmugCalls/29661"
   }
  ]
 }
