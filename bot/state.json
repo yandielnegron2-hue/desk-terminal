@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-18T08:18:51.971Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "ASTRA: top-10 share unknown; liquidity unknown",
+   "mint": "6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump",
+   "source": "SmugCalls https://t.me/SmugCalls/32728"
+  },
+  {
+   "t": "2026-12-18T08:18:43.767Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "e: top-10 share unknown; liq $7231 < $10000",
+   "mint": "2ticx6v578Z4Wm6ebkmUbjrr1cHmzK7Fi83Nit2Spump",
+   "source": "SmugCalls https://t.me/SmugCalls/32730"
+  },
+  {
    "t": "2026-12-18T02:14:25.822Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,22 +1601,6 @@
    "msg": "RM: top-10 share unknown; liq $8378 < $10000",
    "mint": "EW1b9rcLAJe634mgxb5r4bVYxDoGU37o7YazBzjTpump",
    "source": "PumpPillSignals https://t.me/PumpPillSignals/52164"
-  },
-  {
-   "t": "2026-11-08T22:52:27.426Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Eepydog: top-10 share unknown; liquidity unknown",
-   "mint": "HcgPrnK34imBSCzwag6pmmcSHzKcMbon7W8hicEvpump",
-   "source": "SmugCalls https://t.me/SmugCalls/24496"
-  },
-  {
-   "t": "2026-11-08T19:11:41.573Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ASI: LP status unknown; top-10 share unknown; liq $2 < $10000",
-   "mint": "E2nKLEbnSSd85ssJg4JYmHwD1VAtWncZwdF8hU9Rpump",
-   "source": "SmugCalls https://t.me/SmugCalls/24476"
   }
  ],
  "consecutiveLosses": 0,
@@ -1980,8 +1980,10 @@
   "CZJTYaAA8zitAsbALegrgjxxwQPWsDJLnEttU3C9pump": "2026-12-17T23:05:23+00:00",
   "8RLnKn8g6omEvjFNPK7y3CXrhCzNQ17GpCgHnPkvpump": "2026-12-17T22:55:24+00:00",
   "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump": "2026-12-18T02:10:46+00:00",
-  "3UwDuh1E244i2eAGqJ8w6pNf4SosYSCmuHD87KFeXVoa": "2026-12-18T02:07:39+00:00"
+  "3UwDuh1E244i2eAGqJ8w6pNf4SosYSCmuHD87KFeXVoa": "2026-12-18T02:07:39+00:00",
+  "2ticx6v578Z4Wm6ebkmUbjrr1cHmzK7Fi83Nit2Spump": "2026-12-18T08:18:17+00:00",
+  "6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump": "2026-12-18T08:11:29+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-18T02:14:26.123Z"
+ "lastRun": "2026-12-18T08:18:52.272Z"
 }
