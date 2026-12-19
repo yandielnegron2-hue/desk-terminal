@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-19T23:28:23.618Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Rabbi: top-10 share unknown; liquidity unknown",
+   "mint": "74YtGnZSFTfrq8WGYAzAQNq7S7nCZ6ZtPYEiTKsSpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33023"
+  },
+  {
+   "t": "2026-12-19T23:28:15.353Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "E-Coin: top-10 share unknown; liq $2640 < $10000",
+   "mint": "9hjEuJ8sBtufWby7Te5vZ77KKigow9E9iVUouoLMpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33024"
+  },
+  {
    "t": "2026-12-19T20:36:48.134Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,22 +1601,6 @@
    "msg": "Pedro: LP status unknown; top-10 share unknown; liq $3 < $10000",
    "mint": "49Mi3huGs2feAAzr8f2ssiPThgRF5PNifoGPpRUEpump",
    "source": "SmugCalls https://t.me/SmugCalls/24826"
-  },
-  {
-   "t": "2026-11-10T23:10:01.999Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Insane: top-10 share unknown; liquidity unknown",
-   "mint": "GRDgwZSvSvnrsFhiLnWUN1ZzLLztJTw7CiLwnkBapump",
-   "source": "SmugCalls https://t.me/SmugCalls/24827"
-  },
-  {
-   "t": "2026-11-10T18:02:24.330Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "EDMUND: top-10 share unknown; liquidity unknown",
-   "mint": "B2aiF8jCTXR44gBjvVLSRcowez2iqQ5iDwHWFUV3pump",
-   "source": "SmugCalls https://t.me/SmugCalls/24776"
   }
  ],
  "consecutiveLosses": 0,
@@ -1992,8 +1992,10 @@
   "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump": "2026-12-19T13:25:58+00:00",
   "YYDNBcBqLvUzgg7rSPWqv8r3wVsngCoqmp3jDg8pump": "2026-12-19T13:24:43+00:00",
   "7gYRrzuLgvCjWaLniuAEbNp4Z3RwQijrVLJ4gqCcpump": "2026-12-19T20:28:19+00:00",
-  "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump": "2026-12-19T20:23:32+00:00"
+  "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump": "2026-12-19T20:23:32+00:00",
+  "9hjEuJ8sBtufWby7Te5vZ77KKigow9E9iVUouoLMpump": "2026-12-19T23:21:18+00:00",
+  "74YtGnZSFTfrq8WGYAzAQNq7S7nCZ6ZtPYEiTKsSpump": "2026-12-19T23:20:41+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-19T20:36:48.435Z"
+ "lastRun": "2026-12-19T23:28:23.919Z"
 }
