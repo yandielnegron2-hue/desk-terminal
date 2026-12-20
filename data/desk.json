@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:09:58.637Z",
+ "updated": "2026-12-20T18:19:20.090Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -41,6 +41,30 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-20T18:19:19.789Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "MW: top-10 share unknown; liquidity unknown",
+   "mint": "BiXzMHe6icyFkmuKh8KJ3srJ3ePK7r3vTG2QJon5pump",
+   "source": "SmugCalls https://t.me/SmugCalls/33161"
+  },
+  {
+   "t": "2026-12-20T18:19:11.482Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "DUCK⁠: top-10 share unknown; liquidity unknown",
+   "mint": "EVeMWfySFqhcH3cALgZYydCFf2fLcJGFy1kZEvdfpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33162"
+  },
+  {
+   "t": "2026-12-20T18:19:03.197Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Flywheel: top-10 share unknown",
+   "mint": "8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33164"
+  },
   {
    "t": "2026-12-20T07:59:21.755Z",
    "mode": "PAPER",
@@ -496,30 +520,6 @@
    "msg": "BASALT: top-10 share unknown; liquidity unknown",
    "mint": "7TtD2MLywj9dZX4eA7TbkmsuH41hKiRSY797Jdgvdwoa",
    "source": "SmugCalls https://t.me/SmugCalls/30213"
-  },
-  {
-   "t": "2026-12-07T14:35:09.534Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "UNIVERSAL: top-10 share unknown; liquidity unknown",
-   "mint": "7U5uc26mR2QsfjrLyt3Uo4LcGPNjHtjzNo5a4VU7pump",
-   "source": "SmugCalls https://t.me/SmugCalls/30214"
-  },
-  {
-   "t": "2026-12-07T14:35:01.053Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "UNIVERSAL: top-10 share unknown; liquidity unknown",
-   "mint": "6s4KV7dVEKCQcztitTMbbdy4fY39HFX458ZFo1ZEqBHU",
-   "source": "SmugCalls https://t.me/SmugCalls/30215"
-  },
-  {
-   "t": "2026-12-07T14:34:52.381Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "BASALT: top-10 share unknown",
-   "mint": "9AVbjg34nf2h9Kwt56Hr1qBzL6pnAgDZYtgewZ84MsRv",
-   "source": "SmugCalls https://t.me/SmugCalls/30216"
   }
  ]
 }
