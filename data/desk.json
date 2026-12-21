@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:45:37.777Z",
+ "updated": "2026-12-21T06:26:23.331Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 2,
+ "feedLagSec": 1,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,30 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-21T06:26:23.031Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Elf: top-10 share unknown; liquidity unknown",
+   "mint": "DcQLXtXg9KhQXDWysgi5bF4W8okhtKy8ByLhjvnjpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33247"
+  },
+  {
+   "t": "2026-12-21T06:26:14.629Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "PRETRAIN: top-10 share unknown; liquidity unknown",
+   "mint": "C5XduBG4dansdzKC6Hg31obuGdvooDZNa4wD8tntoooo",
+   "source": "SmugCalls https://t.me/SmugCalls/33248"
+  },
+  {
+   "t": "2026-12-21T06:26:06.227Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "MIT: top-10 share unknown; liquidity unknown",
+   "mint": "2rdf2FwjRAEGEo2FbD2ui6N5wSLWSfcXSTXyasA5pump",
+   "source": "SmugCalls https://t.me/SmugCalls/33249"
+  },
   {
    "t": "2026-12-21T00:45:37.478Z",
    "mode": "PAPER",
@@ -496,30 +520,6 @@
    "msg": "WSBULL: top-10 share unknown; liquidity unknown",
    "mint": "4zFRrGTp3ygnBFGkAgU8srktXwoS5HxHvybbktrVvnRD",
    "source": "SmugCalls https://t.me/SmugCalls/30457"
-  },
-  {
-   "t": "2026-12-08T14:56:56.653Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Shitcoin: top-10 share unknown",
-   "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
-   "source": "SmugCalls https://t.me/SmugCalls/30458"
-  },
-  {
-   "t": "2026-12-08T14:56:48.454Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Poppy: top-10 share unknown; liquidity unknown",
-   "mint": "mFz2MWxzHALUrinaS744CjLekH8x8xV8oZbvQVppump",
-   "source": "SmugCalls https://t.me/SmugCalls/30459"
-  },
-  {
-   "t": "2026-12-08T14:56:40.222Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Poppy: top-10 share unknown; liquidity unknown",
-   "mint": "3MDKkiY4hp2KrA14gVuWQ4AjmfPFV7eas7kLSMfk7q4K",
-   "source": "SmugCalls https://t.me/SmugCalls/30460"
   }
  ]
 }
