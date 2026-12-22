@@ -3,6 +3,14 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-22T10:42:24.206Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "솔라나: top-10 share unknown; liq $6536 < $10000",
+   "mint": "3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump",
+   "source": "SmugCalls https://t.me/SmugCalls/33470"
+  },
+  {
    "t": "2026-12-22T03:34:21.471Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1593,14 +1601,6 @@
    "msg": "HATCH: top-10 share unknown",
    "mint": "46r5vJSK4vZWvU4roBXoQYoBZE8d4nmN3b6wRa6Gpump",
    "source": "PumpPillSignals https://t.me/PumpPillSignals/52427"
-  },
-  {
-   "t": "2026-11-13T01:20:25.603Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "SA: top-10 share unknown; liquidity unknown",
-   "mint": "GWecAdBcFHJCqpeQFuw31vtCriUZrHYeMUQ9YP2w6keS",
-   "source": "SmugCalls https://t.me/SmugCalls/25210"
   }
  ],
  "consecutiveLosses": 0,
@@ -2011,8 +2011,9 @@
   "5NqYmP9UPPCt69PFL7BG2Lh2FvoMdNBP2ZiRQLMexHd3": "2026-12-21T15:47:07+00:00",
   "HfgWmgYoYwDPHDYAiFceXX8eJPBYPoJw8Z67Y1xYwe4D": "2026-12-21T15:44:02+00:00",
   "Bc572DNftcbEQQXMNXhf5e1eSuLGSufnj2fLY3zopump": "2026-12-21T22:37:14+00:00",
-  "EtfUrGhwMA7wweHmfcrzYAueEmv2j1cnNWw9U4GrperC": "2026-12-22T03:23:58+00:00"
+  "EtfUrGhwMA7wweHmfcrzYAueEmv2j1cnNWw9U4GrperC": "2026-12-22T03:23:58+00:00",
+  "3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump": "2026-12-22T10:28:39+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-22T03:34:21.772Z"
+ "lastRun": "2026-12-22T10:42:24.507Z"
 }
