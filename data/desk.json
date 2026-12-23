@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:07:58.350Z",
+ "updated": "2026-12-23T16:31:12.493Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -41,6 +41,14 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-23T16:31:12.192Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "MEME: top-10 share unknown",
+   "mint": "GfruoaagA7pozddcyv2mmFP6SPgjo6ekkGZVS3AMpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33678"
+  },
   {
    "t": "2026-12-23T02:43:50.495Z",
    "mode": "PAPER",
@@ -512,14 +520,6 @@
    "msg": "TWIN: top-10 share unknown; liquidity unknown",
    "mint": "9AgYBaBgwc2cCcuHy6PaE4adxSYeVPQpKtFhtG7hpump",
    "source": "SmugCalls https://t.me/SmugCalls/31635"
-  },
-  {
-   "t": "2026-12-13T06:58:51.830Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "inu: top-10 share unknown; liquidity unknown",
-   "mint": "6vmt1jjMHWXRAoR1sQEDRZhVCFM5DLEkcQJy1bUFpump",
-   "source": "SmugCalls https://t.me/SmugCalls/31478"
   }
  ]
 }
