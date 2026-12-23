@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-23T21:29:08.914Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Blinky: top-10 share unknown; liquidity unknown",
+   "mint": "4qGYzMcygoFQHrb9FuCbpHWuCHN3GqckqrujFQGqpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33720"
+  },
+  {
+   "t": "2026-12-23T21:29:00.499Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "JENSEN: top-10 share unknown",
+   "mint": "5xDVpGRyoqnCebVhdt1aRneTkWKs7HB7zYg8xDkRpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33721"
+  },
+  {
    "t": "2026-12-23T16:31:12.192Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,22 +1601,6 @@
    "msg": "LOS: top-10 share unknown",
    "mint": "YVKBLjpuUHyxBwECzdFDH1FSvHFR6H91uf6UPMm8LoS",
    "source": "SmugCalls https://t.me/SmugCalls/25577"
-  },
-  {
-   "t": "2026-11-14T15:25:45.918Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "SLIDES: top-10 share unknown",
-   "mint": "8JNcbK2bWFxQnZsR6xQtgB3en7DcFSXW5xSyh6fYpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/52562"
-  },
-  {
-   "t": "2026-11-14T08:55:05.373Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ZERO: top-10 share unknown; liquidity unknown",
-   "mint": "871DxYvpVaagQbdwzGN6BXfWTXFkQGVCDMF3dktqpump",
-   "source": "SmugCalls https://t.me/SmugCalls/25495"
   }
  ],
  "consecutiveLosses": 0,
@@ -2018,8 +2018,10 @@
   "5nwMJRxjH6UjcCNBY2R76fAaf3sGqjKrP3kzEJvzAVbJ": "2026-12-23T02:34:28+00:00",
   "2nTWgqa9TTzAWT8cJsn1aRufPEQpvy2ttSKyXrrWpump": "2026-12-23T02:32:48+00:00",
   "DF2m5NvZpL514jLuegQDYYcqxUN9qNx72vt8cPk5pump": "2026-12-23T02:30:23+00:00",
-  "GfruoaagA7pozddcyv2mmFP6SPgjo6ekkGZVS3AMpump": "2026-12-23T16:26:49+00:00"
+  "GfruoaagA7pozddcyv2mmFP6SPgjo6ekkGZVS3AMpump": "2026-12-23T16:26:49+00:00",
+  "5xDVpGRyoqnCebVhdt1aRneTkWKs7HB7zYg8xDkRpump": "2026-12-23T21:26:06+00:00",
+  "4qGYzMcygoFQHrb9FuCbpHWuCHN3GqckqrujFQGqpump": "2026-12-23T21:15:51+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-23T16:31:12.493Z"
+ "lastRun": "2026-12-23T21:29:09.215Z"
 }
