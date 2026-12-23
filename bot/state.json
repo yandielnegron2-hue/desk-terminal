@@ -3,6 +3,46 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-23T02:43:50.495Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "ZUG: top-10 share unknown; liquidity unknown",
+   "mint": "DF2m5NvZpL514jLuegQDYYcqxUN9qNx72vt8cPk5pump",
+   "source": "SmugCalls https://t.me/SmugCalls/33601"
+  },
+  {
+   "t": "2026-12-23T02:43:42.263Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Hannah: top-10 share unknown; liquidity unknown",
+   "mint": "2nTWgqa9TTzAWT8cJsn1aRufPEQpvy2ttSKyXrrWpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33602"
+  },
+  {
+   "t": "2026-12-23T02:43:34.142Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "CTO: top-10 share unknown; liquidity unknown",
+   "mint": "5nwMJRxjH6UjcCNBY2R76fAaf3sGqjKrP3kzEJvzAVbJ",
+   "source": "SmugCalls https://t.me/SmugCalls/33603"
+  },
+  {
+   "t": "2026-12-23T02:43:25.995Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Lulu: top-10 share unknown; liquidity unknown",
+   "mint": "HwAw2p6HpDfkkEsHpkypYmdhY83CLL8ZpG76T2TwagTQ",
+   "source": "SmugCalls https://t.me/SmugCalls/33604"
+  },
+  {
+   "t": "2026-12-23T02:43:17.692Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "PRV: top-10 share unknown; liquidity unknown",
+   "mint": "AP8yS51mC2cjxWWUd75ARaqEHvE5LRHx9jknMU7tpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33605"
+  },
+  {
    "t": "2026-12-22T10:42:24.206Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1561,50 +1601,10 @@
    "msg": "Angel: top-10 share unknown; liquidity unknown",
    "mint": "Hrd1QQnFeZJdX5wYLBmj4SVDcwqXLh8TyJunx4zspump",
    "source": "SmugCalls https://t.me/SmugCalls/25427"
-  },
-  {
-   "t": "2026-11-13T22:00:44.375Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "CYBER: top-10 share unknown; liquidity unknown",
-   "mint": "mHBNqnUU9paYEV8HUmemYvbeUT55dTou1tCr1Lvpump",
-   "source": "SmugCalls https://t.me/SmugCalls/25390"
-  },
-  {
-   "t": "2026-11-13T22:00:36.083Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "CYBER: LP status unknown; top-10 share unknown; liq $2 < $10000",
-   "mint": "4cSD3ZBfJtnb3ueroDzCzPiVMCch4BRosLNDnEnXpump",
-   "source": "SmugCalls https://t.me/SmugCalls/25391"
-  },
-  {
-   "t": "2026-11-13T22:00:27.854Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "SI: top-10 share unknown; liquidity unknown",
-   "mint": "GdukYtVz7rBJu6Nxp52zsJqVNFEJyjTuVHHDzooMpump",
-   "source": "SmugCalls https://t.me/SmugCalls/25392"
-  },
-  {
-   "t": "2026-11-13T22:00:19.674Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "KOSMIK: top-10 share unknown",
-   "mint": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/52495"
-  },
-  {
-   "t": "2026-11-13T08:10:05.254Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "HATCH: top-10 share unknown",
-   "mint": "46r5vJSK4vZWvU4roBXoQYoBZE8d4nmN3b6wRa6Gpump",
-   "source": "PumpPillSignals https://t.me/PumpPillSignals/52427"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -2012,8 +2012,13 @@
   "HfgWmgYoYwDPHDYAiFceXX8eJPBYPoJw8Z67Y1xYwe4D": "2026-12-21T15:44:02+00:00",
   "Bc572DNftcbEQQXMNXhf5e1eSuLGSufnj2fLY3zopump": "2026-12-21T22:37:14+00:00",
   "EtfUrGhwMA7wweHmfcrzYAueEmv2j1cnNWw9U4GrperC": "2026-12-22T03:23:58+00:00",
-  "3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump": "2026-12-22T10:28:39+00:00"
+  "3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump": "2026-12-22T10:28:39+00:00",
+  "AP8yS51mC2cjxWWUd75ARaqEHvE5LRHx9jknMU7tpump": "2026-12-23T02:39:33+00:00",
+  "HwAw2p6HpDfkkEsHpkypYmdhY83CLL8ZpG76T2TwagTQ": "2026-12-23T02:36:13+00:00",
+  "5nwMJRxjH6UjcCNBY2R76fAaf3sGqjKrP3kzEJvzAVbJ": "2026-12-23T02:34:28+00:00",
+  "2nTWgqa9TTzAWT8cJsn1aRufPEQpvy2ttSKyXrrWpump": "2026-12-23T02:32:48+00:00",
+  "DF2m5NvZpL514jLuegQDYYcqxUN9qNx72vt8cPk5pump": "2026-12-23T02:30:23+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-22T22:27:33.881Z"
+ "lastRun": "2026-12-23T02:43:50.796Z"
 }
