@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:53:35.604Z",
+ "updated": "2026-12-24T15:10:10.206Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 1,
+ "feedLagSec": 2,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,30 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-24T15:10:09.906Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "SantaHat: top-10 share unknown; liquidity unknown",
+   "mint": "5AB4SkADGQRpuCZv5mHexEk9VbxkeU9nPzjjt76zxPuh",
+   "source": "SmugCalls https://t.me/SmugCalls/33846"
+  },
+  {
+   "t": "2026-12-24T15:10:01.758Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "ELFHAT: top-10 share unknown; liquidity unknown",
+   "mint": "BsVhkXwmj9Se7aypQBTawmAXNnc5iEJh2E1pfRzdpump",
+   "source": "SmugCalls https://t.me/SmugCalls/33847"
+  },
+  {
+   "t": "2026-12-24T15:09:53.662Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "GREENMAS: top-10 share unknown; liq $1305 < $10000",
+   "mint": "S1rYnSFz41AM9JhLNqGAQ6qPKHQUAqNMLnC7Vaypump",
+   "source": "SmugCalls https://t.me/SmugCalls/33848"
+  },
   {
    "t": "2026-12-24T07:53:35.303Z",
    "mode": "PAPER",
@@ -496,30 +520,6 @@
    "msg": "αι: top-10 share unknown; liquidity unknown",
    "mint": "Dw17eTFvudns68vmRELg2qtWp6DQ3dNUGmFjo6bmn73A",
    "source": "SmugCalls https://t.me/SmugCalls/32214"
-  },
-  {
-   "t": "2026-12-16T03:12:02.642Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ant: top-10 share unknown; liquidity unknown",
-   "mint": "7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj",
-   "source": "SmugCalls https://t.me/SmugCalls/32215"
-  },
-  {
-   "t": "2026-12-15T07:40:51.477Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "santa: top-10 share unknown; liq $6989 < $10000",
-   "mint": "CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump",
-   "source": "SmugCalls https://t.me/SmugCalls/31974"
-  },
-  {
-   "t": "2026-12-15T07:40:43.461Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Bodie: top-10 share unknown; liquidity unknown",
-   "mint": "Btu4qpdnoVdbgXaN1m6hj31HkaXMZQwwKznnDMETpump",
-   "source": "SmugCalls https://t.me/SmugCalls/31975"
   }
  ]
 }
