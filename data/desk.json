@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:23:42.061Z",
+ "updated": "2026-12-26T23:50:00.857Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 1,
+ "feedLagSec": 2,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,14 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-26T23:50:00.557Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Limoncello: top-10 share unknown; liquidity unknown",
+   "mint": "Fchn39fDUtfNdTEbY716hCD5GpnywbbeSJBxgXq4pump",
+   "source": "SmugCalls https://t.me/SmugCalls/34184"
+  },
   {
    "t": "2026-12-26T20:23:41.760Z",
    "mode": "PAPER",
@@ -512,14 +520,6 @@
    "msg": "e: top-10 share unknown; liq $7231 < $10000",
    "mint": "2ticx6v578Z4Wm6ebkmUbjrr1cHmzK7Fi83Nit2Spump",
    "source": "SmugCalls https://t.me/SmugCalls/32730"
-  },
-  {
-   "t": "2026-12-18T02:14:25.822Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "a/aut: top-10 share unknown; liq $2395 < $10000",
-   "mint": "3UwDuh1E244i2eAGqJ8w6pNf4SosYSCmuHD87KFeXVoa",
-   "source": "SmugCalls https://t.me/SmugCalls/32676"
   }
  ]
 }
