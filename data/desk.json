@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:28:48.820Z",
+ "updated": "2026-12-26T16:35:55.110Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 2,
+ "feedLagSec": 3,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,22 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-26T16:35:54.811Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "CAPY: top-10 share unknown; liq $2130 < $10000",
+   "mint": "Bd3Wa63yW2rxMCvXmVeuKLQ1kzuqLjMdv4GumTG1CAPY",
+   "source": "SmugCalls https://t.me/SmugCalls/34123"
+  },
+  {
+   "t": "2026-12-26T16:35:46.465Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "DIDI: LP status unknown; top-10 share unknown; liq $5 < $10000",
+   "mint": "7qNc6GZqaSQSsZ8yCG4mLqTNxcRJYhi3vb8MnicDpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34124"
+  },
   {
    "t": "2026-12-26T10:28:48.520Z",
    "mode": "PAPER",
@@ -504,22 +520,6 @@
    "msg": "HUMAN: top-10 share unknown; liquidity unknown",
    "mint": "8RLnKn8g6omEvjFNPK7y3CXrhCzNQ17GpCgHnPkvpump",
    "source": "SmugCalls https://t.me/SmugCalls/32636"
-  },
-  {
-   "t": "2026-12-17T23:09:45.682Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ARTEX: top-10 share unknown; liquidity unknown",
-   "mint": "CZJTYaAA8zitAsbALegrgjxxwQPWsDJLnEttU3C9pump",
-   "source": "SmugCalls https://t.me/SmugCalls/32637"
-  },
-  {
-   "t": "2026-12-17T19:50:45.062Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Nikumaru: top-10 share unknown; liquidity unknown",
-   "mint": "QKkGfof9y6xc9SisPa4GVknZ5YHnVCrGYHDGCuypump",
-   "source": "SmugCalls https://t.me/SmugCalls/32590"
   }
  ]
 }
