@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:37:46.158Z",
+ "updated": "2026-12-27T20:59:12.185Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 2,
+ "feedLagSec": 1,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,14 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-27T20:59:11.884Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "OTTO: top-10 share unknown; liquidity unknown",
+   "mint": "2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34296"
+  },
   {
    "t": "2026-12-27T16:37:45.857Z",
    "mode": "PAPER",
@@ -512,14 +520,6 @@
    "msg": "BAWK: top-10 share unknown",
    "mint": "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump",
    "source": "SmugCalls https://t.me/SmugCalls/32836"
-  },
-  {
-   "t": "2026-12-18T19:43:02.467Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Helium: top-10 share unknown; liquidity unknown",
-   "mint": "Cfo6MC81W5CDswwUy9W19enmx3HgLdx2Giy6QrEKpump",
-   "source": "SmugCalls https://t.me/SmugCalls/32816"
   }
  ]
 }
