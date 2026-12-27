@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:54:56.260Z",
+ "updated": "2026-12-27T09:39:54.817Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 1,
+ "feedLagSec": 2,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,14 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-27T09:39:54.516Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "BATCH: top-10 share unknown; liq $6765 < $10000",
+   "mint": "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH",
+   "source": "SmugCalls https://t.me/SmugCalls/34230"
+  },
   {
    "t": "2026-12-27T02:54:55.960Z",
    "mode": "PAPER",
@@ -512,14 +520,6 @@
    "msg": "gitworth: top-10 share unknown",
    "mint": "DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump",
    "source": "SmugCalls https://t.me/SmugCalls/32783"
-  },
-  {
-   "t": "2026-12-18T08:18:51.971Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ASTRA: top-10 share unknown; liquidity unknown",
-   "mint": "6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump",
-   "source": "SmugCalls https://t.me/SmugCalls/32728"
   }
  ]
 }

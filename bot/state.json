@@ -3,6 +3,14 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-27T09:39:54.516Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "BATCH: top-10 share unknown; liq $6765 < $10000",
+   "mint": "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH",
+   "source": "SmugCalls https://t.me/SmugCalls/34230"
+  },
+  {
    "t": "2026-12-27T02:54:55.960Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1593,14 +1601,6 @@
    "msg": "BUSTED: top-10 share unknown",
    "mint": "Gg3XUJHFoFSha6cWFDT2im8mtNuSHhCzp2D4naowpump",
    "source": "PumpPillSignals https://t.me/PumpPillSignals/52931"
-  },
-  {
-   "t": "2026-11-18T01:44:03.892Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "DЕWIЕ: top-10 share unknown; liquidity unknown",
-   "mint": "GzHCniEYu7SeFYvNCrmL2HgEePd2bVViKTx7pwtwpump",
-   "source": "SmugCalls https://t.me/SmugCalls/26271"
   }
  ],
  "consecutiveLosses": 0,
@@ -2041,8 +2041,9 @@
   "8P5efoiVfNKtUbM2ujmb6JGYC3WxenBF483T2GBxpump": "2026-12-26T20:16:53+00:00",
   "EgKBUUrdpZmD9n2mG8YqXbYaRm68c4Rrz91Dxd6dpump": "2026-12-26T20:11:32+00:00",
   "Fchn39fDUtfNdTEbY716hCD5GpnywbbeSJBxgXq4pump": "2026-12-26T23:47:44+00:00",
-  "3pQFYUdJuogGBJTER4R34i619WE1XVPcZaBpikV7pump": "2026-12-27T02:43:04+00:00"
+  "3pQFYUdJuogGBJTER4R34i619WE1XVPcZaBpikV7pump": "2026-12-27T02:43:04+00:00",
+  "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH": "2026-12-27T09:38:43+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-27T02:54:56.260Z"
+ "lastRun": "2026-12-27T09:39:54.817Z"
 }
