@@ -3,6 +3,14 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-28T07:26:15.010Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Swan: top-10 share unknown; liquidity unknown",
+   "mint": "FMvEXxEwDPg6X7mnLpy2QkakRmEBwXHcjNURUy7Gpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34346"
+  },
+  {
    "t": "2026-12-28T00:42:45.505Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1593,14 +1601,6 @@
    "msg": "NASDUCK: top-10 share unknown",
    "mint": "7qgvmEdQSp5xhAss5efBRgCgywe1PRGMgb9ZAJsBpump",
    "source": "PumpPillSignals https://t.me/PumpPillSignals/53064"
-  },
-  {
-   "t": "2026-11-19T00:13:46.403Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "GTA: LP status unknown; top-10 share unknown; liq $3 < $10000",
-   "mint": "F28Qa5D56ko5n7te3Km7W52qkvKUF3XAe7X9wpvjpump",
-   "source": "SmugCalls https://t.me/SmugCalls/26427"
   }
  ],
  "consecutiveLosses": 0,
@@ -2045,8 +2045,9 @@
   "TfDzBauNEC1oMZytbmSsXrtGWvQUGz7ffAs39mvBTCH": "2026-12-27T09:38:43+00:00",
   "8QckM1uVvpd4N5XwqppsFdySe8fkkAqxFVFhnTKxpump": "2026-12-27T16:23:10+00:00",
   "2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump": "2026-12-27T20:50:14+00:00",
-  "6XFGMVGtmr2iTW1kgtcjp4VRVt9UF5SHfm4zF4AyRUSH": "2026-12-28T00:29:07+00:00"
+  "6XFGMVGtmr2iTW1kgtcjp4VRVt9UF5SHfm4zF4AyRUSH": "2026-12-28T00:29:07+00:00",
+  "FMvEXxEwDPg6X7mnLpy2QkakRmEBwXHcjNURUy7Gpump": "2026-12-28T07:19:53+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-28T00:42:45.806Z"
+ "lastRun": "2026-12-28T07:26:15.310Z"
 }
