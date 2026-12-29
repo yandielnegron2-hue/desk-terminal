@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:49:46.625Z",
+ "updated": "2026-12-29T22:28:22.728Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 3,
+ "feedLagSec": 2,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,14 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-29T22:28:22.427Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Clancy: top-10 share unknown; liquidity unknown",
+   "mint": "4HfpoEvCuv9Fwy95WfudJBDjJvYvay8HAggXdK3npump",
+   "source": "SmugCalls https://t.me/SmugCalls/34562"
+  },
   {
    "t": "2026-12-29T16:49:46.324Z",
    "mode": "PAPER",
@@ -508,14 +516,6 @@
    "msg": "NIHIL: top-10 share unknown; liquidity unknown",
    "mint": "2sqQ4CZSPx6BGHNTNwtN5fhuniajjvpM9ncLpfsyfSPn",
    "source": "SmugCalls https://t.me/SmugCalls/33048"
-  },
-  {
-   "t": "2026-12-19T23:28:23.618Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Rabbi: top-10 share unknown; liquidity unknown",
-   "mint": "74YtGnZSFTfrq8WGYAzAQNq7S7nCZ6ZtPYEiTKsSpump",
-   "source": "SmugCalls https://t.me/SmugCalls/33023"
   }
  ]
 }
