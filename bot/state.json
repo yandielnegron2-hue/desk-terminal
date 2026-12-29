@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-29T01:40:38.361Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "2027: top-10 share unknown; liquidity unknown",
+   "mint": "2KoAjnwkYCqLRCRZgQ7EGZ6xiZ2TP7fZQEmZgnmDk8aK",
+   "source": "SmugCalls https://t.me/SmugCalls/34423"
+  },
+  {
+   "t": "2026-12-29T01:40:29.850Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "CLANK: top-10 share unknown",
+   "mint": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34424"
+  },
+  {
    "t": "2026-12-28T18:00:44.110Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1585,26 +1601,10 @@
    "msg": "3: LP status unknown; top-10 share unknown; liq $3 < $10000",
    "mint": "GXZLK9o2HvSNocucpkPppSBBHsT16W9ntnJVTLCj9Nui",
    "source": "SmugCalls https://t.me/SmugCalls/26490"
-  },
-  {
-   "t": "2026-11-19T16:43:03.751Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "NI: top-10 share unknown; liquidity unknown",
-   "mint": "2kYqgC7N2MJ5qZFZStCFjuusuW5Q6143mfuhiduKpump",
-   "source": "SmugCalls https://t.me/SmugCalls/26491"
-  },
-  {
-   "t": "2026-11-19T07:28:01.279Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "IRL: top-10 share unknown; liq $8611 < $10000",
-   "mint": "AP77Ja9RP2EqTtau8rAzwb8b1yGUonk7cbv4hSv3pump",
-   "source": "SmugCalls https://t.me/SmugCalls/26455"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-28",
+ "day": "2026-12-29",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -2047,8 +2047,10 @@
   "2KpTXKLC4EPnhvAuQ7Xe8jheUk1fqLsfnK47vcTGpump": "2026-12-27T20:50:14+00:00",
   "6XFGMVGtmr2iTW1kgtcjp4VRVt9UF5SHfm4zF4AyRUSH": "2026-12-28T00:29:07+00:00",
   "FMvEXxEwDPg6X7mnLpy2QkakRmEBwXHcjNURUy7Gpump": "2026-12-28T07:19:53+00:00",
-  "BrnqtM7LwaerZgQdPSciMAEYoF9bS2vQVeYKaSgvpump": "2026-12-28T17:53:00+00:00"
+  "BrnqtM7LwaerZgQdPSciMAEYoF9bS2vQVeYKaSgvpump": "2026-12-28T17:53:00+00:00",
+  "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": "2026-12-29T01:36:09+00:00",
+  "2KoAjnwkYCqLRCRZgQ7EGZ6xiZ2TP7fZQEmZgnmDk8aK": "2026-12-29T01:25:27+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-28T18:00:44.412Z"
+ "lastRun": "2026-12-29T01:40:38.660Z"
 }

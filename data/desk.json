@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:00:44.412Z",
+ "updated": "2026-12-29T01:40:38.660Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 1,
+ "feedLagSec": 2,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,22 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2026-12-29T01:40:38.361Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "2027: top-10 share unknown; liquidity unknown",
+   "mint": "2KoAjnwkYCqLRCRZgQ7EGZ6xiZ2TP7fZQEmZgnmDk8aK",
+   "source": "SmugCalls https://t.me/SmugCalls/34423"
+  },
+  {
+   "t": "2026-12-29T01:40:29.850Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "CLANK: top-10 share unknown",
+   "mint": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34424"
+  },
   {
    "t": "2026-12-28T18:00:44.110Z",
    "mode": "PAPER",
@@ -504,22 +520,6 @@
    "msg": "Anthropic: top-10 share unknown",
    "mint": "YYDNBcBqLvUzgg7rSPWqv8r3wVsngCoqmp3jDg8pump",
    "source": "SmugCalls https://t.me/SmugCalls/32941"
-  },
-  {
-   "t": "2026-12-19T13:33:15.412Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "SHRINK: top-10 share unknown",
-   "mint": "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump",
-   "source": "SmugCalls https://t.me/SmugCalls/32942"
-  },
-  {
-   "t": "2026-12-19T07:37:24.667Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "CRAFT: top-10 share unknown; liquidity unknown",
-   "mint": "6KsDAhoCRNV6L4jTBoGAyjjEFNGBjnT7XUjWLGxb6aUf",
-   "source": "SmugCalls https://t.me/SmugCalls/32909"
   }
  ]
 }
