@@ -3,6 +3,14 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-30T10:05:02.329Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "SPACES: top-10 share unknown; liquidity unknown",
+   "mint": "4KnaCA6xBcfY4Q2Bg5Bu9NgP49CHsJ4CFeKNu73ypump",
+   "source": "SmugCalls https://t.me/SmugCalls/34656"
+  },
+  {
    "t": "2026-12-30T02:54:51.235Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1589,14 +1597,6 @@
    "msg": "Kiska: top-10 share unknown; liquidity unknown",
    "mint": "479TUAtSzdYa1vz6LuBeaKCJumveuxBKLENsdbfGpump",
    "source": "SmugCalls https://t.me/SmugCalls/26879"
-  },
-  {
-   "t": "2026-11-21T01:45:17.067Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "IFO: top-10 share unknown; liquidity unknown",
-   "mint": "Bf4FGHtYLdxhpNAcw12x1Y2iubCwuPssvaLWuTmEpump",
-   "source": "SmugCalls https://t.me/SmugCalls/26796"
   }
  ],
  "consecutiveLosses": 0,
@@ -2053,8 +2053,9 @@
   "4HfpoEvCuv9Fwy95WfudJBDjJvYvay8HAggXdK3npump": "2026-12-29T22:14:33+00:00",
   "6tg7kZtov8EVrF3ZVVSd4yG9NCATTRg9ckeVTPH3pump": "2026-12-30T02:50:11+00:00",
   "37CTKnH3VTVReUxCar4kuctAhGm85wmFFWiKfgH9pump": "2026-12-30T02:42:16+00:00",
-  "DWMnXycTTbr5K544KAvUrmPsWQDLurggj7RFpiHypump": "2026-12-30T02:41:12+00:00"
+  "DWMnXycTTbr5K544KAvUrmPsWQDLurggj7RFpiHypump": "2026-12-30T02:41:12+00:00",
+  "4KnaCA6xBcfY4Q2Bg5Bu9NgP49CHsJ4CFeKNu73ypump": "2026-12-30T09:50:26+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-30T02:54:51.535Z"
+ "lastRun": "2026-12-30T10:05:02.629Z"
 }
