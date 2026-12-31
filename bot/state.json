@@ -3,6 +3,30 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-31T18:52:13.938Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "SIMM: top-10 share unknown; liq $2355 < $10000",
+   "mint": "BRqGSabX5JF67j2VgvmFq91rXjEn7dPDWrKoAWASpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34919"
+  },
+  {
+   "t": "2026-12-31T18:52:05.674Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "BELIEF: top-10 share unknown; liquidity unknown",
+   "mint": "6CqKmeQTQNFW9gJnh6apcK7so3AE94TUkgkpnuYxpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34920"
+  },
+  {
+   "t": "2026-12-31T18:51:57.390Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "10M: top-10 share unknown",
+   "mint": "3ZwWFFqcAPkdTuJDLX3zJCbmFqbkQouUY5wgs2aWpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34921"
+  },
+  {
    "t": "2026-12-31T11:17:21.509Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1573,30 +1597,6 @@
    "msg": "COAL: top-10 share unknown; liquidity unknown",
    "mint": "5sZCi2s5MA9X8MBxT9AgmZTEm1QMUY2xZvh3cyrfpump",
    "source": "SmugCalls https://t.me/SmugCalls/27009"
-  },
-  {
-   "t": "2026-11-22T01:39:37.115Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Santa: LP status unknown; top-10 share unknown; liq $3 < $10000",
-   "mint": "GibjqQwWJFtufQiTG7dAPNnazU8rZMPmeYCjco9Wpump",
-   "source": "SmugCalls https://t.me/SmugCalls/27010"
-  },
-  {
-   "t": "2026-11-21T21:46:30.856Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "BEAR: LP status unknown; top-10 share unknown; liq $1 < $10000",
-   "mint": "9aDNu3JSWBq6YNDEwPLNguRFw8q9ey3E5VuLsfYFpump",
-   "source": "SmugCalls https://t.me/SmugCalls/26953"
-  },
-  {
-   "t": "2026-11-21T21:46:13.971Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Vodkat: top-10 share unknown; liq $9891 < $10000",
-   "mint": "FxUMvvYHW6r41wtbbm4V52Hnu7cyyFfqhSXuwmuypump",
-   "source": "SmugCalls https://t.me/SmugCalls/26954"
   }
  ],
  "consecutiveLosses": 0,
@@ -2059,8 +2059,11 @@
   "8xVezuxZaMzPxz24832yPixvXw4CYSHFZEwWW5Krpump": "2026-12-30T22:50:56+00:00",
   "E6xh8nUDrf93rvR1JMD2sL5upeysdWuUaBGkxAAGpump": "2026-12-31T03:16:42+00:00",
   "wDmVRvBC9BBG3qrfuj79zVW2v5WhKUcP1sAkom8pump": "2026-12-31T03:15:44+00:00",
-  "GYDZrHLa4zTqNAjKJtUKXYW78yL27dphHGJfbLWqpump": "2026-12-31T11:12:26+00:00"
+  "GYDZrHLa4zTqNAjKJtUKXYW78yL27dphHGJfbLWqpump": "2026-12-31T11:12:26+00:00",
+  "3ZwWFFqcAPkdTuJDLX3zJCbmFqbkQouUY5wgs2aWpump": "2026-12-31T18:47:15+00:00",
+  "6CqKmeQTQNFW9gJnh6apcK7so3AE94TUkgkpnuYxpump": "2026-12-31T18:43:50+00:00",
+  "BRqGSabX5JF67j2VgvmFq91rXjEn7dPDWrKoAWASpump": "2026-12-31T18:40:49+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-31T11:17:21.811Z"
+ "lastRun": "2026-12-31T18:52:14.239Z"
 }
