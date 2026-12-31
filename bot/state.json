@@ -3,6 +3,22 @@
  "positions": [],
  "log": [
   {
+   "t": "2026-12-31T03:21:05.627Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "TNN: top-10 share unknown; liquidity unknown",
+   "mint": "wDmVRvBC9BBG3qrfuj79zVW2v5WhKUcP1sAkom8pump",
+   "source": "SmugCalls https://t.me/SmugCalls/34804"
+  },
+  {
+   "t": "2026-12-31T03:20:56.875Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "Neko: top-10 share unknown; liquidity unknown",
+   "mint": "E6xh8nUDrf93rvR1JMD2sL5upeysdWuUaBGkxAAGpump",
+   "source": "SmugCalls https://t.me/SmugCalls/34805"
+  },
+  {
    "t": "2026-12-30T22:56:17.334Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1581,26 +1597,10 @@
    "msg": "Deg: top-10 share unknown; liquidity unknown",
    "mint": "Ftx59JFy5JkAph6SnXNwGjTqwSBN84BwA48M9Lbipump",
    "source": "SmugCalls https://t.me/SmugCalls/26873"
-  },
-  {
-   "t": "2026-11-21T16:26:26.524Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "メイ: top-10 share unknown",
-   "mint": "GhjBM6WhME2QLERYrDh1Mfb59vXVVb3oEyXyTBtgG1Uo",
-   "source": "SmugCalls https://t.me/SmugCalls/26874"
-  },
-  {
-   "t": "2026-11-21T16:26:18.082Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "Mei-Chan: LP status unknown; top-10 share unknown; liq $1 < $10000",
-   "mint": "Hovcn7Eo2xsFirXgXKB53obSL9vAFdFxVRDVbGD7pump",
-   "source": "SmugCalls https://t.me/SmugCalls/26877"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -2056,8 +2056,10 @@
   "DWMnXycTTbr5K544KAvUrmPsWQDLurggj7RFpiHypump": "2026-12-30T02:41:12+00:00",
   "4KnaCA6xBcfY4Q2Bg5Bu9NgP49CHsJ4CFeKNu73ypump": "2026-12-30T09:50:26+00:00",
   "7NptgmGQuBt6UX3bZeZkiBk3ezFeS7APxF8vdgn9pump": "2026-12-30T17:34:14+00:00",
-  "8xVezuxZaMzPxz24832yPixvXw4CYSHFZEwWW5Krpump": "2026-12-30T22:50:56+00:00"
+  "8xVezuxZaMzPxz24832yPixvXw4CYSHFZEwWW5Krpump": "2026-12-30T22:50:56+00:00",
+  "E6xh8nUDrf93rvR1JMD2sL5upeysdWuUaBGkxAAGpump": "2026-12-31T03:16:42+00:00",
+  "wDmVRvBC9BBG3qrfuj79zVW2v5WhKUcP1sAkom8pump": "2026-12-31T03:15:44+00:00"
  },
  "spy": {},
- "lastRun": "2026-12-30T22:56:17.635Z"
+ "lastRun": "2026-12-31T03:21:05.927Z"
 }
