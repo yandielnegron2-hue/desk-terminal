@@ -1,205 +1,205 @@
 {
- "scrapedAt": "2026-12-31T23:55:39+00:00",
+ "scrapedAt": "2027-01-01T04:54:26+00:00",
  "calls": [
   {
    "channel": "SmugCalls",
-   "time": "2026-12-31T23:47:31+00:00",
-   "link": "https://t.me/SmugCalls/34964",
-   "symbol": "goat1101",
-   "ca": "Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump",
+   "time": "2027-01-01T04:29:35+00:00",
+   "link": "https://t.me/SmugCalls/34996",
+   "symbol": null,
+   "ca": "DkynBbvUHmmpF3P73NBHJr66MPoCZBZARVR3eiS5pump",
+   "callMc": 11000.0,
+   "callLiq": 6000.0,
+   "text": "😏 SMUG CALL $10M DkynBbvUHmmpF3P73NBHJr66MPoCZBZARVR3eiS5pump 💊 MC ~$11K · Liq $6K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T04:29:28+00:00",
+   "link": "https://t.me/SmugCalls/34995",
+   "symbol": "HORSMEN",
+   "ca": "63iMxknRMkjJoTJ2SJr5G7jXgJwGWYMBZKS7B1xcpump",
+   "callMc": 9400.0,
+   "callLiq": null,
+   "text": "🚀 LAUNCH $HORSMEN 63iMxknRMkjJoTJ2SJr5G7jXgJwGWYMBZKS7B1xcpump proven deployer · fresh pad 💊 MC ~$9.4K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T04:28:33+00:00",
+   "link": "https://t.me/SmugCalls/34994",
+   "symbol": null,
+   "ca": "DkynBbvUHmmpF3P73NBHJr66MPoCZBZARVR3eiS5pump",
+   "callMc": 11000.0,
+   "callLiq": 6000.0,
+   "text": "😏 SMUG CALL $10M DkynBbvUHmmpF3P73NBHJr66MPoCZBZARVR3eiS5pump 💊 MC ~$11K · Liq $6K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T04:24:19+00:00",
+   "link": "https://t.me/SmugCalls/34993",
+   "symbol": null,
+   "ca": "DkynBbvUHmmpF3P73NBHJr66MPoCZBZARVR3eiS5pump",
+   "callMc": 11000.0,
+   "callLiq": 6000.0,
+   "text": "😏 SMUG CALL $10M DkynBbvUHmmpF3P73NBHJr66MPoCZBZARVR3eiS5pump 💊 MC ~$11K · Liq $6K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T04:21:46+00:00",
+   "link": "https://t.me/SmugCalls/34992",
+   "symbol": "Gireumee",
+   "ca": "98QqPbqF6BFvbuZudp7pVrK5ns8u6dsESi8pAEvXpump",
+   "callMc": 8000.0,
+   "callLiq": null,
+   "text": "🚀 LAUNCH $Gireumee 98QqPbqF6BFvbuZudp7pVrK5ns8u6dsESi8pAEvXpump proven deployer · fresh pad 💊 MC ~$8.0K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T04:15:24+00:00",
+   "link": "https://t.me/SmugCalls/34991",
+   "symbol": "Mogwarts",
+   "ca": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+   "callMc": null,
+   "callLiq": null,
+   "text": "🛬 MIGRATION WATCH $Mogwarts graduated & holding +67% above migration price (5m in) 8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T04:09:10+00:00",
+   "link": "https://t.me/SmugCalls/34990",
+   "symbol": "Nostalgia",
+   "ca": "caXbck8RXPGQPp1imXxqytHGPfyqfHabNpqunQwpump",
+   "callMc": 6000.0,
+   "callLiq": null,
+   "text": "🚀 LAUNCH $Nostalgia caXbck8RXPGQPp1imXxqytHGPfyqfHabNpqunQwpump proven deployer · zero dev buys — pure outside demand 💊 MC ~$6.0K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T03:49:56+00:00",
+   "link": "https://t.me/SmugCalls/34989",
+   "symbol": "Mogwarts",
+   "ca": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+   "callMc": null,
+   "callLiq": null,
+   "text": "🛬 MIGRATION WATCH $Mogwarts graduated & holding +67% above migration price (5m in) 8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T03:37:40+00:00",
+   "link": "https://t.me/SmugCalls/34988",
+   "symbol": "Starscream",
+   "ca": "BGG9z4vmpZvJXT1vrHF1u8HtQvobHbXD9Qh4RdoCRvex",
+   "callMc": 8000.0,
+   "callLiq": 4000.0,
+   "text": "😏 SMUG CALL $Starscream BGG9z4vmpZvJXT1vrHF1u8HtQvobHbXD9Qh4RdoCRvex 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T03:00:09+00:00",
+   "link": "https://t.me/SmugCalls/34987",
+   "symbol": "xqcapp",
+   "ca": "4YBx88VV6qMps9t781fHCtFYHHBHz7XzKRkZWTmFpump",
+   "callMc": 8000.0,
+   "callLiq": 4000.0,
+   "text": "😏 SMUG CALL $xqcapp 4YBx88VV6qMps9t781fHCtFYHHBHz7XzKRkZWTmFpump 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T02:33:23+00:00",
+   "link": "https://t.me/SmugCalls/34986",
+   "symbol": "free",
+   "ca": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+   "callMc": null,
+   "callLiq": null,
+   "text": "🛬 MIGRATION WATCH $free graduated & holding +144% above migration price (5m in) no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T02:19:13+00:00",
+   "link": "https://t.me/SmugCalls/34985",
+   "symbol": "free",
+   "ca": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+   "callMc": null,
+   "callLiq": null,
+   "text": "🛬 MIGRATION WATCH $free graduated & holding +144% above migration price (5m in) no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T02:06:32+00:00",
+   "link": "https://t.me/SmugCalls/34984",
+   "symbol": "HOLDERS",
+   "ca": "Ez14gHr2NcaznvfcybHe1xHZpByw3GrgHUB3En7xpump",
+   "callMc": 12000.0,
+   "callLiq": 6000.0,
+   "text": "😏 SMUG CALL $HOLDERS Ez14gHr2NcaznvfcybHe1xHZpByw3GrgHUB3En7xpump 💊 MC ~$12K · Liq $6K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T02:01:14+00:00",
+   "link": "https://t.me/SmugCalls/34983",
+   "symbol": null,
+   "ca": "F5ifY6b8RpJLuv7E2xuSsgQ1FZBLCxgTQD9gfsrQpump",
    "callMc": 11000.0,
    "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $goat1101 Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump 💊 MC ~$11K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+   "text": "😏 SMUG CALL $22M F5ifY6b8RpJLuv7E2xuSsgQ1FZBLCxgTQD9gfsrQpump 💊 MC ~$11K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-31T23:16:33+00:00",
-   "link": "https://t.me/SmugCalls/34963",
-   "symbol": "BOBBY",
-   "ca": "3NkKuZD6hSyR19qhKt8nUsfhx65JNkRFBsyA2pFApump",
+   "time": "2027-01-01T01:27:14+00:00",
+   "link": "https://t.me/SmugCalls/34982",
+   "symbol": "Solana",
+   "ca": "7pmSMvgtETmujoP8U9T8W4FR42A8NSjMy7UF6ByZwA5D",
+   "callMc": 7000.0,
+   "callLiq": 4000.0,
+   "text": "😏 SMUG CALL $Solana 7pmSMvgtETmujoP8U9T8W4FR42A8NSjMy7UF6ByZwA5D 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T01:22:06+00:00",
+   "link": "https://t.me/SmugCalls/34981",
+   "symbol": "CAT",
+   "ca": "H4MfcVAE4YgiDUi1vhvhhKVUkXBqxubdLST7W8Aupump",
+   "callMc": 10000.0,
+   "callLiq": 5000.0,
+   "text": "😏 SMUG CALL $CAT H4MfcVAE4YgiDUi1vhvhhKVUkXBqxubdLST7W8Aupump 💊 MC ~$10K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T01:13:16+00:00",
+   "link": "https://t.me/SmugCalls/34979",
+   "symbol": "CarlGPT",
+   "ca": "4XevmCYUvRjzRudZ6QRF8mhKdpr7jwiCEm79J3m2pump",
+   "callMc": 10000.0,
+   "callLiq": 5000.0,
+   "text": "😏 SMUG CALL $CarlGPT 4XevmCYUvRjzRudZ6QRF8mhKdpr7jwiCEm79J3m2pump 💊 MC ~$10K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T01:13:16+00:00",
+   "link": "https://t.me/SmugCalls/34980",
+   "symbol": "CarlGPT",
+   "ca": "4XevmCYUvRjzRudZ6QRF8mhKdpr7jwiCEm79J3m2pump",
+   "callMc": 10000.0,
+   "callLiq": 5000.0,
+   "text": "😏 SMUG CALL $CarlGPT 4XevmCYUvRjzRudZ6QRF8mhKdpr7jwiCEm79J3m2pump 💊 MC ~$10K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+  },
+  {
+   "channel": "SmugCalls",
+   "time": "2027-01-01T01:10:03+00:00",
+   "link": "https://t.me/SmugCalls/34978",
+   "symbol": "InuYear",
+   "ca": "EPcm5qw1RoMcqAE1854rTvthkY721yLXKqwB3ReKpump",
    "callMc": 8000.0,
    "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $BOBBY 3NkKuZD6hSyR19qhKt8nUsfhx65JNkRFBsyA2pFApump 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+   "text": "😏 SMUG CALL $InuYear EPcm5qw1RoMcqAE1854rTvthkY721yLXKqwB3ReKpump 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "SmugCalls",
-   "time": "2026-12-31T23:11:49+00:00",
-   "link": "https://t.me/SmugCalls/34962",
-   "symbol": "RESOLUTION",
-   "ca": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump",
-   "callMc": 9000.0,
-   "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $RESOLUTION HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump 💊 MC ~$9K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T23:08:56+00:00",
-   "link": "https://t.me/SmugCalls/34961",
-   "symbol": "PI",
-   "ca": "7vk7cYgfWHWjha27T9F3m8neQx5p58G2fRmybjCqpump",
+   "time": "2027-01-01T00:49:16+00:00",
+   "link": "https://t.me/SmugCalls/34977",
+   "symbol": "Pirinolo",
+   "ca": "G4UK2ggA83Ty7RXoJVEh8Bu4euNPpDaXhSdj1ycj8PLT",
    "callMc": 8000.0,
    "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $PI 7vk7cYgfWHWjha27T9F3m8neQx5p58G2fRmybjCqpump 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T23:03:35+00:00",
-   "link": "https://t.me/SmugCalls/34960",
-   "symbol": "RESOLUTION",
-   "ca": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump",
-   "callMc": 9000.0,
-   "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $RESOLUTION HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump 💊 MC ~$9K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T23:01:08+00:00",
-   "link": "https://t.me/SmugCalls/34959",
-   "symbol": "RESOLUTION",
-   "ca": "HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump",
-   "callMc": 9000.0,
-   "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $RESOLUTION HVoyewqzyWadb4zar1XXu4JMiBhBrBJXWXwN54m1pump 💊 MC ~$9K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:56:38+00:00",
-   "link": "https://t.me/SmugCalls/34958",
-   "symbol": "FART",
-   "ca": "4b5CWDYSSmzb3RggrGn9BCGyWZtAJnH3WrvgrQ6kwqfo",
-   "callMc": 7000.0,
-   "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $FART 4b5CWDYSSmzb3RggrGn9BCGyWZtAJnH3WrvgrQ6kwqfo 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:51:55+00:00",
-   "link": "https://t.me/SmugCalls/34957",
-   "symbol": "🚀",
-   "ca": "2uzjcGz4XT3oZpTPYA7G4qQRYNthzoQqTDn1E69Mpump",
-   "callMc": null,
-   "callLiq": null,
-   "text": "📉 RETRACE WATCH $🚀 did 3.4x post-migration, now ~40% off peak high-risk zone — most don't recover 2uzjcGz4XT3oZpTPYA7G4qQRYNthzoQqTDn1E69Mpump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:49:45+00:00",
-   "link": "https://t.me/SmugCalls/34956",
-   "symbol": null,
-   "ca": "DhNDUZZvpce3Fug73cghuSYAV6sV6j3A4VLGkCw3pump",
-   "callMc": null,
-   "callLiq": null,
-   "text": "🛬 MIGRATION WATCH $10M graduated & holding +69% above migration price (5m in) DhNDUZZvpce3Fug73cghuSYAV6sV6j3A4VLGkCw3pump ⚡ Axiom · 📱 FOMO · 📈 GMGN not a call. DYOR"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:32:41+00:00",
-   "link": "https://t.me/SmugCalls/34955",
-   "symbol": "AINN",
-   "ca": "24LEnMZ8Tr3X7BzR8jdksLHJiLYqC5weo8tPQjBGuGYr",
-   "callMc": 9300.0,
-   "callLiq": null,
-   "text": "🚀 LAUNCH $AINN 24LEnMZ8Tr3X7BzR8jdksLHJiLYqC5weo8tPQjBGuGYr proven deployer · fresh pad 💊 MC ~$9.3K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:29:04+00:00",
-   "link": "https://t.me/SmugCalls/34954",
-   "symbol": "AINN",
-   "ca": "24LEnMZ8Tr3X7BzR8jdksLHJiLYqC5weo8tPQjBGuGYr",
-   "callMc": 9300.0,
-   "callLiq": null,
-   "text": "🚀 LAUNCH $AINN 24LEnMZ8Tr3X7BzR8jdksLHJiLYqC5weo8tPQjBGuGYr proven deployer · fresh pad 💊 MC ~$9.3K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:20:36+00:00",
-   "link": "https://t.me/SmugCalls/34953",
-   "symbol": "ONAIR",
-   "ca": "airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy",
-   "callMc": 7000.0,
-   "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $ONAIR airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:15:26+00:00",
-   "link": "https://t.me/SmugCalls/34952",
-   "symbol": "ONAIR",
-   "ca": "airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy",
-   "callMc": 7000.0,
-   "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $ONAIR airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:10:00+00:00",
-   "link": "https://t.me/SmugCalls/34951",
-   "symbol": "ONAIR",
-   "ca": "airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy",
-   "callMc": 7000.0,
-   "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $ONAIR airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy 💊 MC ~$7K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:06:52+00:00",
-   "link": "https://t.me/SmugCalls/34950",
-   "symbol": "Bullyear",
-   "ca": "WWgTJudUYQPKzMWWzG66zv5WMKhpuR1CZrL5yBbpump",
-   "callMc": 8000.0,
-   "callLiq": 4000.0,
-   "text": "😏 SMUG CALL $Bullyear WWgTJudUYQPKzMWWzG66zv5WMKhpuR1CZrL5yBbpump 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:02:27+00:00",
-   "link": "https://t.me/SmugCalls/34949",
-   "symbol": null,
-   "ca": "58PP9fZ7f2uDNbxegquUFR4z8UBCUhZafqEkqcUMpump",
-   "callMc": 9000.0,
-   "callLiq": 5000.0,
-   "text": "😏 SMUG CALL $27CAT 58PP9fZ7f2uDNbxegquUFR4z8UBCUhZafqEkqcUMpump 💊 MC ~$9K · Liq $5K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T22:01:27+00:00",
-   "link": "https://t.me/SmugCalls/34948",
-   "symbol": "Ruby",
-   "ca": "FFGoCGu2wpANaTT4aUMEqDYGYZLPaQSVVD9u7NEepump",
-   "callMc": 17000.0,
-   "callLiq": null,
-   "text": "🚀 LAUNCH $Ruby FFGoCGu2wpANaTT4aUMEqDYGYZLPaQSVVD9u7NEepump proven deployer · zero dev buys — pure outside demand 💊 MC ~$17.0K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T21:47:29+00:00",
-   "link": "https://t.me/SmugCalls/34947",
-   "symbol": "INFLATE",
-   "ca": "CFmS7QsHz5PVoqutAmPVyKN9bMPWjHytsrrsWv3Epump",
-   "callMc": 15000.0,
-   "callLiq": null,
-   "text": "🚀 LAUNCH $INFLATE CFmS7QsHz5PVoqutAmPVyKN9bMPWjHytsrrsWv3Epump proven deployer · zero dev buys — pure outside demand 💊 MC ~$15.0K ⚡ Axiom · 📱 FOMO · 📈 GMGN fresh off the pad. DYOR, fam. 😏"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T21:44:17+00:00",
-   "link": "https://t.me/SmugCalls/34946",
-   "symbol": "FRONTIERRSI",
-   "ca": "AiQhU1AJRJvqmpaapJFtgBb2sc11wbWU1ZkcEvTdpump",
-   "callMc": 17000.0,
-   "callLiq": 8000.0,
-   "text": "😏 SMUG CALL $FRONTIERRSI AiQhU1AJRJvqmpaapJFtgBb2sc11wbWU1ZkcEvTdpump 💊 MC ~$17K · Liq $8K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
-  },
-  {
-   "channel": "SmugCalls",
-   "time": "2026-12-31T21:40:29+00:00",
-   "link": "https://t.me/SmugCalls/34945",
-   "symbol": "FRONTIERRSI",
-   "ca": "AiQhU1AJRJvqmpaapJFtgBb2sc11wbWU1ZkcEvTdpump",
-   "callMc": 17000.0,
-   "callLiq": 8000.0,
-   "text": "😏 SMUG CALL $FRONTIERRSI AiQhU1AJRJvqmpaapJFtgBb2sc11wbWU1ZkcEvTdpump 💊 MC ~$17K · Liq $8K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
+   "text": "😏 SMUG CALL $Pirinolo G4UK2ggA83Ty7RXoJVEh8Bu4euNPpDaXhSdj1ycj8PLT 💊 MC ~$8K · Liq $4K ⚡ Axiom · 📱 FOMO · 📈 GMGN aped early. DYOR, fam. 🔥"
   },
   {
    "channel": "bitconggems",
