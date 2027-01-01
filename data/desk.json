@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:18:50.104Z",
+ "updated": "2027-01-01T20:55:28.838Z",
  "mode": "PAPER",
  "kill": false,
  "wallet": "4xG2SGezmt21LwZ4oRTj2bFpTvhpyAFjVVaTyb4p1LUu",
@@ -15,7 +15,7 @@
   "kill": false,
   "blockEntries": false
  },
- "feedLagSec": 3,
+ "feedLagSec": 2,
  "config": {
   "sizeFraction": 0.02,
   "maxOpenPositions": 5,
@@ -41,6 +41,38 @@
  "spyWallets": [],
  "positions": [],
  "log": [
+  {
+   "t": "2027-01-01T20:55:28.537Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "SKULLINU: top-10 share unknown",
+   "mint": "FeJtHYvTndCMUgNwECHHL7LjPZR3Zc81vT6iUxNupump",
+   "source": "SmugCalls https://t.me/SmugCalls/35121"
+  },
+  {
+   "t": "2027-01-01T20:55:20.012Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "SI: top-10 share unknown; liquidity unknown",
+   "mint": "Eh7f35fZFkLw4WgJKxFU5K4otmu3WUsx7mLNHk5apump",
+   "source": "SmugCalls https://t.me/SmugCalls/35122"
+  },
+  {
+   "t": "2027-01-01T20:55:11.520Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "COOKIE: top-10 share unknown; liquidity unknown",
+   "mint": "ETWbPR7eQfS8ie8BsTGNGABifgR6n6qCipBH72ncpump",
+   "source": "SmugCalls https://t.me/SmugCalls/35123"
+  },
+  {
+   "t": "2027-01-01T20:55:02.960Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "NI: top-10 share unknown; liquidity unknown",
+   "mint": "AJ2zdc3L9WadkVg3jNaw793gn8z2XLc3MvAbar2hpump",
+   "source": "SmugCalls https://t.me/SmugCalls/35124"
+  },
   {
    "t": "2027-01-01T13:18:49.803Z",
    "mode": "PAPER",
@@ -484,38 +516,6 @@
    "msg": "Lulu: top-10 share unknown; liquidity unknown",
    "mint": "HwAw2p6HpDfkkEsHpkypYmdhY83CLL8ZpG76T2TwagTQ",
    "source": "SmugCalls https://t.me/SmugCalls/33604"
-  },
-  {
-   "t": "2026-12-23T02:43:17.692Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "PRV: top-10 share unknown; liquidity unknown",
-   "mint": "AP8yS51mC2cjxWWUd75ARaqEHvE5LRHx9jknMU7tpump",
-   "source": "SmugCalls https://t.me/SmugCalls/33605"
-  },
-  {
-   "t": "2026-12-22T10:42:24.206Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "솔라나: top-10 share unknown; liq $6536 < $10000",
-   "mint": "3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump",
-   "source": "SmugCalls https://t.me/SmugCalls/33470"
-  },
-  {
-   "t": "2026-12-22T03:34:21.471Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "PERC: top-10 share unknown; liq $2294 < $10000",
-   "mint": "EtfUrGhwMA7wweHmfcrzYAueEmv2j1cnNWw9U4GrperC",
-   "source": "SmugCalls https://t.me/SmugCalls/33439"
-  },
-  {
-   "t": "2026-12-21T22:47:51.878Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "DOGGO: top-10 share unknown; liquidity unknown",
-   "mint": "Bc572DNftcbEQQXMNXhf5e1eSuLGSufnj2fLY3zopump",
-   "source": "SmugCalls https://t.me/SmugCalls/33389"
   }
  ]
 }

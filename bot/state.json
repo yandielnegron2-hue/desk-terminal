@@ -3,6 +3,38 @@
  "positions": [],
  "log": [
   {
+   "t": "2027-01-01T20:55:28.537Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "SKULLINU: top-10 share unknown",
+   "mint": "FeJtHYvTndCMUgNwECHHL7LjPZR3Zc81vT6iUxNupump",
+   "source": "SmugCalls https://t.me/SmugCalls/35121"
+  },
+  {
+   "t": "2027-01-01T20:55:20.012Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "SI: top-10 share unknown; liquidity unknown",
+   "mint": "Eh7f35fZFkLw4WgJKxFU5K4otmu3WUsx7mLNHk5apump",
+   "source": "SmugCalls https://t.me/SmugCalls/35122"
+  },
+  {
+   "t": "2027-01-01T20:55:11.520Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "COOKIE: top-10 share unknown; liquidity unknown",
+   "mint": "ETWbPR7eQfS8ie8BsTGNGABifgR6n6qCipBH72ncpump",
+   "source": "SmugCalls https://t.me/SmugCalls/35123"
+  },
+  {
+   "t": "2027-01-01T20:55:02.960Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "NI: top-10 share unknown; liquidity unknown",
+   "mint": "AJ2zdc3L9WadkVg3jNaw793gn8z2XLc3MvAbar2hpump",
+   "source": "SmugCalls https://t.me/SmugCalls/35124"
+  },
+  {
    "t": "2027-01-01T13:18:49.803Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1565,38 +1597,6 @@
    "msg": "bobcat: top-10 share unknown; liquidity unknown",
    "mint": "3y6ih4Q9wn7oNPqvBrcrMFi5GSZSdfZtA6miKqtNpump",
    "source": "SmugCalls https://t.me/SmugCalls/27292"
-  },
-  {
-   "t": "2026-11-23T11:06:16.026Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "DOOM: top-10 share unknown; liquidity unknown",
-   "mint": "35yY5Env1GaYhkyVfXqdN2WN7AyvsDzrVB4vtxM9XdUd",
-   "source": "SmugCalls https://t.me/SmugCalls/27293"
-  },
-  {
-   "t": "2026-11-22T22:02:32.720Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "catinu: top-10 share unknown; liquidity unknown",
-   "mint": "5KCZqSCrPWbmE1r1suhPsQ2QsJiB2z5ULsW34R4Cpump",
-   "source": "SmugCalls https://t.me/SmugCalls/27175"
-  },
-  {
-   "t": "2026-11-22T22:02:24.319Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "ER-100: top-10 share unknown; liq $5794 < $10000",
-   "mint": "6FUsdyjaGrBoG8UNbpWwTp9qu6ehL3SCeHRc1fnepump",
-   "source": "SmugCalls https://t.me/SmugCalls/27176"
-  },
-  {
-   "t": "2026-11-22T22:02:15.874Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "SLOPMAS: top-10 share unknown; liquidity unknown",
-   "mint": "GinQ9J6pUiTt5C5a73YkSJ4N46oF45CWJ65wMidYpump",
-   "source": "SmugCalls https://t.me/SmugCalls/27177"
   }
  ],
  "consecutiveLosses": 0,
@@ -2065,8 +2065,12 @@
   "BRqGSabX5JF67j2VgvmFq91rXjEn7dPDWrKoAWASpump": "2026-12-31T18:40:49+00:00",
   "Cpsy35463s3HpmcYMriPGZkvwnBo4iLMVHWgZ8QWpump": "2026-12-31T23:47:31+00:00",
   "UeUW4fSviZvVSrbw4pvCEKK8EzQ6UYgDfXQkZ1apump": "2027-01-01T13:14:11+00:00",
-  "FSFmMps51NDM4EK97aXg9JJ6TZw99xvcopitkynXpump": "2027-01-01T13:07:53+00:00"
+  "FSFmMps51NDM4EK97aXg9JJ6TZw99xvcopitkynXpump": "2027-01-01T13:07:53+00:00",
+  "AJ2zdc3L9WadkVg3jNaw793gn8z2XLc3MvAbar2hpump": "2027-01-01T20:49:51+00:00",
+  "ETWbPR7eQfS8ie8BsTGNGABifgR6n6qCipBH72ncpump": "2027-01-01T20:46:46+00:00",
+  "Eh7f35fZFkLw4WgJKxFU5K4otmu3WUsx7mLNHk5apump": "2027-01-01T20:44:27+00:00",
+  "FeJtHYvTndCMUgNwECHHL7LjPZR3Zc81vT6iUxNupump": "2027-01-01T20:42:24+00:00"
  },
  "spy": {},
- "lastRun": "2027-01-01T13:18:50.104Z"
+ "lastRun": "2027-01-01T20:55:28.838Z"
 }
