@@ -3,6 +3,14 @@
  "positions": [],
  "log": [
   {
+   "t": "2027-01-02T01:46:54.355Z",
+   "mode": "PAPER",
+   "type": "reject",
+   "msg": "AIDS: top-10 share unknown; liquidity unknown",
+   "mint": "E9vmQecXYfwCXq2ckSEWNC9UFi43QTDwTeYMVzRFpump",
+   "source": "SmugCalls https://t.me/SmugCalls/35194"
+  },
+  {
    "t": "2027-01-01T20:55:28.537Z",
    "mode": "PAPER",
    "type": "reject",
@@ -1589,18 +1597,10 @@
    "msg": "TURKEY: top-10 share unknown; liquidity unknown",
    "mint": "2qyxkwqpnt4iKxyNpi5XLLS5pGCaTWMwQzdbNbobKG5K",
    "source": "SmugCalls https://t.me/SmugCalls/27409"
-  },
-  {
-   "t": "2026-11-23T11:06:24.157Z",
-   "mode": "PAPER",
-   "type": "reject",
-   "msg": "bobcat: top-10 share unknown; liquidity unknown",
-   "mint": "3y6ih4Q9wn7oNPqvBrcrMFi5GSZSdfZtA6miKqtNpump",
-   "source": "SmugCalls https://t.me/SmugCalls/27292"
   }
  ],
  "consecutiveLosses": 0,
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "dayStartBook": 1,
  "seen": {
   "2h6No4wqsn2ckqsWR2JFp1wMF5fiKuJinEQPneT9mdn3": "2026-10-28T03:33:26+00:00",
@@ -2069,8 +2069,9 @@
   "AJ2zdc3L9WadkVg3jNaw793gn8z2XLc3MvAbar2hpump": "2027-01-01T20:49:51+00:00",
   "ETWbPR7eQfS8ie8BsTGNGABifgR6n6qCipBH72ncpump": "2027-01-01T20:46:46+00:00",
   "Eh7f35fZFkLw4WgJKxFU5K4otmu3WUsx7mLNHk5apump": "2027-01-01T20:44:27+00:00",
-  "FeJtHYvTndCMUgNwECHHL7LjPZR3Zc81vT6iUxNupump": "2027-01-01T20:42:24+00:00"
+  "FeJtHYvTndCMUgNwECHHL7LjPZR3Zc81vT6iUxNupump": "2027-01-01T20:42:24+00:00",
+  "E9vmQecXYfwCXq2ckSEWNC9UFi43QTDwTeYMVzRFpump": "2027-01-02T01:40:19+00:00"
  },
  "spy": {},
- "lastRun": "2027-01-01T20:55:28.838Z"
+ "lastRun": "2027-01-02T01:46:54.656Z"
 }
